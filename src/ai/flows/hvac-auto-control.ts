@@ -34,10 +34,8 @@ export type HvacAutoControlOutput = z.infer<typeof HvacAutoControlOutputSchema>;
 
 export async function hvacAutoControl(input: HvacAutoControlInput): Promise<HvacAutoControlOutput> {
   // Dynamic import to avoid client-side bundling of server-only deps
-  const { genkit } = await import('genkit');
-  const { googleAI } = await import('@genkit-ai/googleai');
-  const { ai: _ai } = await import('@/ai/genkit');
-  const ai = (_ai as any) ?? genkit({ plugins: [googleAI()], model: 'googleai/gemini-2.5-flash' });
+  const { getAI } = await import('@/ai/genkit');
+  const ai = (await getAI());
 
   const hvacAutoControlPrompt = ai.definePrompt({
     name: 'hvacAutoControlPrompt',

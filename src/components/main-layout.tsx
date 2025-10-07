@@ -2,6 +2,7 @@
 "use client";
 
 import Link from "next/link";
+import { VersionDisplay } from "@/components/version-display";
 import {
   SidebarProvider,
   Sidebar,
@@ -98,11 +99,17 @@ export function MainLayout({ children }: { children: React.ReactNode }) {
                 </Link>
               </SidebarMenuButton>
             </SidebarMenuItem>
+            <SidebarMenuItem>
+              <SidebarMenuButton tooltip="Zabbix" asChild>
+                <Link href="/zabbix">
+                  <Shield />
+                  Zabbix
+                </Link>
+              </SidebarMenuButton>
+            </SidebarMenuItem>
           </SidebarMenu>
           <div className="flex-1" />
-          <div className="p-4 group-data-[collapsible=icon]:hidden text-sm text-muted-foreground">
-            Version 1.0
-          </div>
+          <VersionDisplay />
         </SidebarContent>
         <SidebarFooter>
         </SidebarFooter>

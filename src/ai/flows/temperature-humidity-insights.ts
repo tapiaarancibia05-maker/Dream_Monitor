@@ -35,12 +35,8 @@ export async function getTemperatureHumidityInsights(
   input: TemperatureHumidityInput
 ): Promise<TemperatureHumidityOutput> {
   // Dynamic import of genkit to keep this module safe for client-side analysis
-  const { genkit } = await import('genkit');
-  const { googleAI } = await import('@genkit-ai/googleai');
-  const { ai: _ai } = await import('@/ai/genkit');
-  // If the project provides `ai` via '@/ai/genkit' we prefer using it;
-  // otherwise, create a local instance (fallback).
-  const ai = (_ai as any) ?? genkit({ plugins: [googleAI()], model: 'googleai/gemini-2.5-flash' });
+  const { getAI } = await import('@/ai/genkit');
+  const ai = (await getAI());
 
   const prompt = ai.definePrompt({
     name: 'temperatureHumidityInsightsPrompt',
@@ -63,7 +59,7 @@ export async function getTemperatureHumidityInsights(
       inputSchema: TemperatureHumidityInputSchema as any,
       outputSchema: TemperatureHumidityOutputSchema as any,
     },
-    async input => {
+    async (input: TemperatureHumidityInput) => {
       const { output } = await prompt(input);
       return output!;
     }

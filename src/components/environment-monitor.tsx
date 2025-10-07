@@ -43,8 +43,8 @@ export function EnvironmentMonitor({ data }: EnvironmentMonitorProps) {
                 }}
              />
             <Legend />
-            <Bar yAxisId="left" dataKey="temperature" fill="hsl(var(--chart-1))" name="Temperature (°C)" radius={[4, 4, 0, 0]} />
-            <Bar yAxisId="right" dataKey="humidity" fill="hsl(var(--chart-2))" name="Humidity (%)" radius={[4, 4, 0, 0]} />
+            <Bar key="temperature" yAxisId="left" dataKey="temperature" fill="hsl(var(--chart-1))" name="Temperature (°C)" radius={[4, 4, 0, 0]} />
+            <Bar key="humidity" yAxisId="right" dataKey="humidity" fill="hsl(var(--chart-2))" name="Humidity (%)" radius={[4, 4, 0, 0]} />
           </BarChart>
         </ResponsiveContainer>
       </CardContent>
