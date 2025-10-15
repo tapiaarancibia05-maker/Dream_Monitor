@@ -1,0 +1,19 @@
+{
+  "zabbix": {
+    "url": "http://34.195.37.40:8080/zabbix/api_jsonrpc.php",
+    "username": "Admin",
+    "password": "DreamTeam2025",
+    "timeout": 10000,
+    "retryAttempts": 3
+  },
+  "fallback": {
+    "enabled": false,
+    "useMockData": false,
+    "mockDataVariation": false
+  },
+  "status": {
+    "lastCheck": null,
+    "isConnected": true,
+    "error": null
+  }
+}

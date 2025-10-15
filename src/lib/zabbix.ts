@@ -1,8 +1,16 @@
 import axios from 'axios';
 
-const API = process.env.ZABBIX_API_URL || process.env.ZABBIX_URL || 'http://127.0.0.1/api_jsonrpc.php';
-const ENV_USER = process.env.ZABBIX_USER;
-const ENV_PASS = process.env.ZABBIX_PASS;
+const API = process.env.ZABBIX_API_URL || process.env.ZABBIX_URL || 'http://34.195.37.40:8080/zabbix/api_jsonrpc.php';
+
+function getEnvUser() {
+  // Fallback a valores hardcodeados si las variables de entorno no están disponibles
+  return process.env.ZABBIX_USER || 'Admin';
+}
+
+function getEnvPass() {
+  // Fallback a valores hardcodeados si las variables de entorno no están disponibles
+  return process.env.ZABBIX_PASS || 'DreamTeam2025';
+}
 
 type RpcReq = {
   jsonrpc: '2.0';
@@ -23,7 +31,10 @@ let authToken: string | null = null;
 let authExpiry = 0; // timestamp ms
 
 async function rawCall<T = any>(req: RpcReq): Promise<RpcRes<T>> {
-  const headers: any = { 'Content-Type': 'application/json' };
+  const headers: any = { 
+    'Content-Type': 'application/json',
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
+  };
   
   // Create request body
   const requestBody: any = {
@@ -40,14 +51,13 @@ async function rawCall<T = any>(req: RpcReq): Promise<RpcRes<T>> {
   
   const res = await axios.post<RpcRes<T>>(API, requestBody, {
     headers,
-    timeout: 30000, // Aumentar timeout a 30 segundos
+    timeout: 30000,
   });
   return res.data;
 }
 
 export async function loginOnce(user: string, password: string): Promise<string> {
   const now = Date.now();
-  // if there's a cached token, return it
   if (authToken && now < authExpiry - 5000) return authToken;
 
   const req: RpcReq = {
@@ -59,23 +69,28 @@ export async function loginOnce(user: string, password: string): Promise<string>
   const r = await rawCall<string>(req);
   if (r.error) throw new Error(r.error.data || r.error.message || 'zabbix login failed');
   authToken = r.result as unknown as string;
-  authExpiry = Date.now() + 25 * 60 * 1000; // 25 minutes
+  authExpiry = Date.now() + 25 * 60 * 1000;
   return authToken;
 }
 
 async function loginIfNeeded(): Promise<string> {
   const now = Date.now();
   if (authToken && now < authExpiry - 5000) return authToken;
-  if (!ENV_USER || !ENV_PASS) throw new Error('ZABBIX_USER/PASS not set in env');
-  return await loginOnce(ENV_USER, ENV_PASS);
+  
+  const user = getEnvUser();
+  const pass = getEnvPass();
+  
+  if (!user || !pass) {
+    throw new Error('ZABBIX_USER/PASS not set in env');
+  }
+  
+  return await loginOnce(user, pass);
 }
 
 export async function zabbixRequest(method: string, params?: any): Promise<any> {
-  // Methods that don't require authentication
   const noAuthMethods = ['apiinfo.version', 'user.login'];
   const needsAuth = !noAuthMethods.includes(method);
   
-  // Ensure we have a token only if needed
   if (needsAuth) {
     await loginIfNeeded();
   }
@@ -87,7 +102,6 @@ export async function zabbixRequest(method: string, params?: any): Promise<any> 
     id: Date.now(),
   };
   
-  // Only add auth token if method requires it
   if (needsAuth && authToken) {
     req.auth = authToken;
   }

@@ -1,0 +1,6053 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "email": "admin@dreammonitor.com",
+      "password": "bb03db30e2c9a4bc4b2f8ac0b4e079d1:ff24d4abcee01f42bd42145310d406f99d109ff3b41f0c6cd9b1bc714e17753a341f009232d17227be7563716542f6ee53511ba058cdd16b55a5ec789531f602",
+      "role": "admin",
+      "createdAt": "2025-10-10T02:02:41.353Z",
+      "lastLogin": "2025-10-14T23:34:19.676Z",
+      "isActive": true
+    },
+    {
+      "username": "ctapiaa",
+      "email": "ctapiaa@dreammonitor.com",
+      "password": "e5326c7c52a3e51ea0a0be5ecb4a40e8:2635d65b4b8c09b0104eafe2c688a0e15faa0adb52b0d359d13e1d417dd3d4ce16703f863f44c2824a9141cfced9d0198f99dea98cc7ae26748adcfc2b035467",
+      "role": "admin",
+      "isActive": true,
+      "id": "1760061816796",
+      "createdAt": "2025-10-10T02:03:36.796Z",
+      "lastLogin": "2025-10-12T23:57:21.700Z"
+    },
+    {
+      "username": "gio",
+      "email": "gio@dreammonitor.com",
+      "password": "3312c71226824710c7a88bd3a469ea5b:4c0c522053798fe50b45c52cd30b4ff279050f4381b190a53a911f885c631ad8b57f9669985c08bcba5cf7da87701780b7fe465a5ce72014b500abf3bd880ac2",
+      "role": "user",
+      "isActive": false,
+      "id": "1760066790905",
+      "createdAt": "2025-10-10T03:26:30.905Z",
+      "lastLogin": "2025-10-11T00:27:04.627Z"
+    },
+    {
+      "username": "mario",
+      "email": "mario@dreammonitor.com",
+      "password": "95341eb6202a198fed7e6e153dca6f00:1e38095489e0bbb0ec6e1e69fd616a17421b35018fe10ab8b987234c4fec53bb80fb7eb06d8e83a25b70977de11666c503be3f42ffcd2a89ad4981b18cdbd953",
+      "role": "operador",
+      "isActive": true,
+      "id": "1760067054367",
+      "createdAt": "2025-10-10T03:30:54.367Z",
+      "lastLogin": "2025-10-11T00:27:19.100Z"
+    },
+    {
+      "username": "Karina",
+      "email": "karina@dreammonitor.com",
+      "password": "7c2af70e7ec1a4022c06666d4ff2c8a2:d2fbebd8bf92d9b31786491cba04bcd13a9bccf4f6ccc32169ee19be186c2c34d1bc2fa2ad105eef853d4707c82463a3b6aeea75cfe5d9172243fb8b64106a1f",
+      "role": "supervisor",
+      "isActive": true,
+      "id": "1760067089660",
+      "createdAt": "2025-10-10T03:31:29.660Z",
+      "lastLogin": "2025-10-11T00:06:25.794Z"
+    }
+  ],
+  "version": "1.0.0",
+  "lastUpdated": "2025-10-15T01:05:18.532Z",
+  "roles": [
+    {
+      "id": "admin",
+      "name": "Administrador",
+      "description": "Administrador con acceso completo al sistema Dream Monitor",
+      "permissions": [
+        "dashboard.view",
+        "users.view",
+        "users.create",
+        "users.edit",
+        "users.delete",
+        "zabbix.view",
+        "zabbix.manage",
+        "settings.view",
+        "settings.edit",
+        "logs.view",
+        "system.admin"
+      ],
+      "isSystem": true,
+      "createdAt": "2025-10-10T02:45:38.295Z",
+      "createdBy": "system"
+    },
+    {
+      "id": "user",
+      "name": "Usuario",
+      "description": "Acceso básico al sistema",
+      "permissions": [
+        "dashboard.view",
+        "zabbix.view",
+        "logs.view"
+      ],
+      "isSystem": false,
+      "createdAt": "2025-10-10T02:45:38.295Z",
+      "createdBy": "system"
+    },
+    {
+      "name": "Operador",
+      "description": "Operador de sistemas solo puede crear usuarios y modificar desde su nivel hacia abajo",
+      "permissions": [
+        "dashboard.view",
+        "users.create",
+        "users.edit",
+        "users.view",
+        "logs.view"
+      ],
+      "isSystem": false,
+      "createdBy": "admin",
+      "id": "operador",
+      "createdAt": "2025-10-10T02:50:59.273Z"
+    },
+    {
+      "name": "Supervisor",
+      "description": "Supervisor con acceso a monitoreo",
+      "permissions": [
+        "dashboard.view",
+        "zabbix.view",
+        "logs.view",
+        "users.view",
+        "users.create",
+        "users.edit"
+      ],
+      "isSystem": false,
+      "createdBy": "admin",
+      "id": "supervisor",
+      "createdAt": "2025-10-10T02:53:58.177Z"
+    }
+  ],
+  "environmentHistory": [
+    {
+      "id": "1760485012411",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21,
+      "humidity": 59,
+      "timestamp": 1760485012411,
+      "createdAt": "2025-10-14T23:36:52.411Z"
+    },
+    {
+      "id": "1760485042188",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21,
+      "humidity": 59,
+      "timestamp": 1760485042188,
+      "createdAt": "2025-10-14T23:37:22.188Z"
+    },
+    {
+      "id": "1760485072134",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.7,
+      "humidity": 60,
+      "timestamp": 1760485072134,
+      "createdAt": "2025-10-14T23:37:52.134Z"
+    },
+    {
+      "id": "1760485102145",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 60,
+      "timestamp": 1760485102145,
+      "createdAt": "2025-10-14T23:38:22.145Z"
+    },
+    {
+      "id": "1760485133221",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 60,
+      "timestamp": 1760485133221,
+      "createdAt": "2025-10-14T23:38:53.221Z"
+    },
+    {
+      "id": "1760485162693",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 63,
+      "timestamp": 1760485162693,
+      "createdAt": "2025-10-14T23:39:22.693Z"
+    },
+    {
+      "id": "1760485192254",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21,
+      "humidity": 64,
+      "timestamp": 1760485192254,
+      "createdAt": "2025-10-14T23:39:52.254Z"
+    },
+    {
+      "id": "1760485222061",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21,
+      "humidity": 62,
+      "timestamp": 1760485222061,
+      "createdAt": "2025-10-14T23:40:22.061Z"
+    },
+    {
+      "id": "1760485252353",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21,
+      "humidity": 64,
+      "timestamp": 1760485252353,
+      "createdAt": "2025-10-14T23:40:52.353Z"
+    },
+    {
+      "id": "1760485282170",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.4,
+      "humidity": 66,
+      "timestamp": 1760485282170,
+      "createdAt": "2025-10-14T23:41:22.170Z"
+    },
+    {
+      "id": "1760485362195",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 62,
+      "timestamp": 1760485362195,
+      "createdAt": "2025-10-14T23:42:42.195Z"
+    },
+    {
+      "id": "1760485363296",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 62,
+      "timestamp": 1760485363296,
+      "createdAt": "2025-10-14T23:42:43.296Z"
+    },
+    {
+      "id": "1760485392291",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 61,
+      "timestamp": 1760485392291,
+      "createdAt": "2025-10-14T23:43:12.291Z"
+    },
+    {
+      "id": "1760485422292",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.4,
+      "humidity": 59,
+      "timestamp": 1760485422292,
+      "createdAt": "2025-10-14T23:43:42.292Z"
+    },
+    {
+      "id": "1760485425289",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.4,
+      "humidity": 59,
+      "timestamp": 1760485425289,
+      "createdAt": "2025-10-14T23:43:45.289Z"
+    },
+    {
+      "id": "1760485426372",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.4,
+      "humidity": 59,
+      "timestamp": 1760485426372,
+      "createdAt": "2025-10-14T23:43:46.372Z"
+    },
+    {
+      "id": "1760485455148",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.4,
+      "humidity": 59,
+      "timestamp": 1760485455148,
+      "createdAt": "2025-10-14T23:44:15.148Z"
+    },
+    {
+      "id": "1760485485168",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.4,
+      "humidity": 59,
+      "timestamp": 1760485485168,
+      "createdAt": "2025-10-14T23:44:45.168Z"
+    },
+    {
+      "id": "1760485515316",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21,
+      "humidity": 59,
+      "timestamp": 1760485515316,
+      "createdAt": "2025-10-14T23:45:15.316Z"
+    },
+    {
+      "id": "1760485545027",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21,
+      "humidity": 59,
+      "timestamp": 1760485545027,
+      "createdAt": "2025-10-14T23:45:45.027Z"
+    },
+    {
+      "id": "1760485575216",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.4,
+      "humidity": 61,
+      "timestamp": 1760485575216,
+      "createdAt": "2025-10-14T23:46:15.216Z"
+    },
+    {
+      "id": "1760485605204",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.1,
+      "humidity": 60,
+      "timestamp": 1760485605204,
+      "createdAt": "2025-10-14T23:46:45.204Z"
+    },
+    {
+      "id": "1760485635186",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21,
+      "humidity": 59,
+      "timestamp": 1760485635186,
+      "createdAt": "2025-10-14T23:47:15.186Z"
+    },
+    {
+      "id": "1760485665109",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21,
+      "humidity": 59,
+      "timestamp": 1760485665109,
+      "createdAt": "2025-10-14T23:47:45.109Z"
+    },
+    {
+      "id": "1760485695267",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.4,
+      "humidity": 63,
+      "timestamp": 1760485695267,
+      "createdAt": "2025-10-14T23:48:15.267Z"
+    },
+    {
+      "id": "1760485725000",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 22.2,
+      "humidity": 72,
+      "timestamp": 1760485725000,
+      "createdAt": "2025-10-14T23:48:45.000Z"
+    },
+    {
+      "id": "1760485755124",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 26.7,
+      "humidity": 93,
+      "timestamp": 1760485755124,
+      "createdAt": "2025-10-14T23:49:15.124Z"
+    },
+    {
+      "id": "1760485942192",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 23,
+      "humidity": 52,
+      "timestamp": 1760485942192,
+      "createdAt": "2025-10-14T23:52:22.192Z"
+    },
+    {
+      "id": "1760485943339",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 23,
+      "humidity": 52,
+      "timestamp": 1760485943339,
+      "createdAt": "2025-10-14T23:52:23.339Z"
+    },
+    {
+      "id": "1760485971758",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 22.6,
+      "humidity": 53,
+      "timestamp": 1760485971758,
+      "createdAt": "2025-10-14T23:52:51.758Z"
+    },
+    {
+      "id": "1760486001928",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 22.2,
+      "humidity": 54,
+      "timestamp": 1760486001928,
+      "createdAt": "2025-10-14T23:53:21.929Z"
+    },
+    {
+      "id": "1760486031902",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486031902,
+      "createdAt": "2025-10-14T23:53:51.902Z"
+    },
+    {
+      "id": "1760486061899",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486061899,
+      "createdAt": "2025-10-14T23:54:21.899Z"
+    },
+    {
+      "id": "1760486091765",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486091765,
+      "createdAt": "2025-10-14T23:54:51.765Z"
+    },
+    {
+      "id": "1760486121793",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486121793,
+      "createdAt": "2025-10-14T23:55:21.793Z"
+    },
+    {
+      "id": "1760486151844",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486151844,
+      "createdAt": "2025-10-14T23:55:51.844Z"
+    },
+    {
+      "id": "1760486181741",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486181741,
+      "createdAt": "2025-10-14T23:56:21.741Z"
+    },
+    {
+      "id": "1760486211900",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486211900,
+      "createdAt": "2025-10-14T23:56:51.900Z"
+    },
+    {
+      "id": "1760486241923",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486241923,
+      "createdAt": "2025-10-14T23:57:21.923Z"
+    },
+    {
+      "id": "1760486271930",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486271930,
+      "createdAt": "2025-10-14T23:57:51.930Z"
+    },
+    {
+      "id": "1760486301867",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486301867,
+      "createdAt": "2025-10-14T23:58:21.867Z"
+    },
+    {
+      "id": "1760486331866",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486331866,
+      "createdAt": "2025-10-14T23:58:51.866Z"
+    },
+    {
+      "id": "1760486361682",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486361682,
+      "createdAt": "2025-10-14T23:59:21.682Z"
+    },
+    {
+      "id": "1760486391780",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486391780,
+      "createdAt": "2025-10-14T23:59:51.780Z"
+    },
+    {
+      "id": "1760486423814",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486423814,
+      "createdAt": "2025-10-15T00:00:23.814Z"
+    },
+    {
+      "id": "1760486452214",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486452214,
+      "createdAt": "2025-10-15T00:00:52.214Z"
+    },
+    {
+      "id": "1760486469362",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486469362,
+      "createdAt": "2025-10-15T00:01:09.362Z"
+    },
+    {
+      "id": "1760486476585",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486476585,
+      "createdAt": "2025-10-15T00:01:16.585Z"
+    },
+    {
+      "id": "1760486482351",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486482351,
+      "createdAt": "2025-10-15T00:01:22.351Z"
+    },
+    {
+      "id": "1760486511386",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486511386,
+      "createdAt": "2025-10-15T00:01:51.386Z"
+    },
+    {
+      "id": "1760486512551",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486512551,
+      "createdAt": "2025-10-15T00:01:52.551Z"
+    },
+    {
+      "id": "1760486541344",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486541344,
+      "createdAt": "2025-10-15T00:02:21.344Z"
+    },
+    {
+      "id": "1760486547182",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486547182,
+      "createdAt": "2025-10-15T00:02:27.182Z"
+    },
+    {
+      "id": "1760486548169",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486548169,
+      "createdAt": "2025-10-15T00:02:28.169Z"
+    },
+    {
+      "id": "1760486577053",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486577053,
+      "createdAt": "2025-10-15T00:02:57.053Z"
+    },
+    {
+      "id": "1760486606971",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486606971,
+      "createdAt": "2025-10-15T00:03:26.971Z"
+    },
+    {
+      "id": "1760486637015",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486637015,
+      "createdAt": "2025-10-15T00:03:57.015Z"
+    },
+    {
+      "id": "1760486759476",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486759476,
+      "createdAt": "2025-10-15T00:05:59.476Z"
+    },
+    {
+      "id": "1760486760528",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486760528,
+      "createdAt": "2025-10-15T00:06:00.528Z"
+    },
+    {
+      "id": "1760486789290",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486789290,
+      "createdAt": "2025-10-15T00:06:29.290Z"
+    },
+    {
+      "id": "1760486819240",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486819240,
+      "createdAt": "2025-10-15T00:06:59.240Z"
+    },
+    {
+      "id": "1760486849216",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486849216,
+      "createdAt": "2025-10-15T00:07:29.216Z"
+    },
+    {
+      "id": "1760486879400",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486879400,
+      "createdAt": "2025-10-15T00:07:59.400Z"
+    },
+    {
+      "id": "1760486909169",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486909169,
+      "createdAt": "2025-10-15T00:08:29.169Z"
+    },
+    {
+      "id": "1760486939198",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486939198,
+      "createdAt": "2025-10-15T00:08:59.198Z"
+    },
+    {
+      "id": "1760486969228",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 21.8,
+      "humidity": 56,
+      "timestamp": 1760486969228,
+      "createdAt": "2025-10-15T00:09:29.228Z"
+    },
+    {
+      "id": "1760486999242",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 18.2,
+      "humidity": 64,
+      "timestamp": 1760486999242,
+      "createdAt": "2025-10-15T00:09:59.242Z"
+    },
+    {
+      "id": "1760487029197",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 18.2,
+      "humidity": 64,
+      "timestamp": 1760487029197,
+      "createdAt": "2025-10-15T00:10:29.197Z"
+    },
+    {
+      "id": "1760487059141",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 18.2,
+      "humidity": 65,
+      "timestamp": 1760487059141,
+      "createdAt": "2025-10-15T00:10:59.141Z"
+    },
+    {
+      "id": "1760487089188",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 18.2,
+      "humidity": 65,
+      "timestamp": 1760487089188,
+      "createdAt": "2025-10-15T00:11:29.188Z"
+    },
+    {
+      "id": "1760487119280",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 18.1,
+      "humidity": 65,
+      "timestamp": 1760487119280,
+      "createdAt": "2025-10-15T00:11:59.280Z"
+    },
+    {
+      "id": "1760487149278",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 17.8,
+      "humidity": 65,
+      "timestamp": 1760487149278,
+      "createdAt": "2025-10-15T00:12:29.278Z"
+    },
+    {
+      "id": "1760487179367",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 17.9,
+      "humidity": 65,
+      "timestamp": 1760487179367,
+      "createdAt": "2025-10-15T00:12:59.367Z"
+    },
+    {
+      "id": "1760487209321",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 18.2,
+      "humidity": 65,
+      "timestamp": 1760487209321,
+      "createdAt": "2025-10-15T00:13:29.321Z"
+    },
+    {
+      "id": "1760487239270",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 18.2,
+      "humidity": 65,
+      "timestamp": 1760487239270,
+      "createdAt": "2025-10-15T00:13:59.270Z"
+    },
+    {
+      "id": "1760487269190",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 18.6,
+      "humidity": 65,
+      "timestamp": 1760487269190,
+      "createdAt": "2025-10-15T00:14:29.190Z"
+    },
+    {
+      "id": "1760487299250",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 18.6,
+      "humidity": 65,
+      "timestamp": 1760487299250,
+      "createdAt": "2025-10-15T00:14:59.250Z"
+    },
+    {
+      "id": "1760487329268",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19,
+      "humidity": 65,
+      "timestamp": 1760487329268,
+      "createdAt": "2025-10-15T00:15:29.268Z"
+    },
+    {
+      "id": "1760487359352",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19,
+      "humidity": 64,
+      "timestamp": 1760487359352,
+      "createdAt": "2025-10-15T00:15:59.352Z"
+    },
+    {
+      "id": "1760487389294",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19,
+      "humidity": 64,
+      "timestamp": 1760487389294,
+      "createdAt": "2025-10-15T00:16:29.295Z"
+    },
+    {
+      "id": "1760487419300",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19,
+      "humidity": 64,
+      "timestamp": 1760487419300,
+      "createdAt": "2025-10-15T00:16:59.300Z"
+    },
+    {
+      "id": "1760487449171",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19,
+      "humidity": 64,
+      "timestamp": 1760487449171,
+      "createdAt": "2025-10-15T00:17:29.172Z"
+    },
+    {
+      "id": "1760487479267",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.4,
+      "humidity": 64,
+      "timestamp": 1760487479267,
+      "createdAt": "2025-10-15T00:17:59.267Z"
+    },
+    {
+      "id": "1760487509219",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.4,
+      "humidity": 63,
+      "timestamp": 1760487509219,
+      "createdAt": "2025-10-15T00:18:29.219Z"
+    },
+    {
+      "id": "1760487539231",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.4,
+      "humidity": 63,
+      "timestamp": 1760487539231,
+      "createdAt": "2025-10-15T00:18:59.231Z"
+    },
+    {
+      "id": "1760487569344",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.4,
+      "humidity": 63,
+      "timestamp": 1760487569344,
+      "createdAt": "2025-10-15T00:19:29.344Z"
+    },
+    {
+      "id": "1760487599410",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.4,
+      "humidity": 63,
+      "timestamp": 1760487599410,
+      "createdAt": "2025-10-15T00:19:59.410Z"
+    },
+    {
+      "id": "1760487629273",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.4,
+      "humidity": 63,
+      "timestamp": 1760487629273,
+      "createdAt": "2025-10-15T00:20:29.273Z"
+    },
+    {
+      "id": "1760487659378",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.4,
+      "humidity": 63,
+      "timestamp": 1760487659378,
+      "createdAt": "2025-10-15T00:20:59.378Z"
+    },
+    {
+      "id": "1760487689368",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.4,
+      "humidity": 62,
+      "timestamp": 1760487689368,
+      "createdAt": "2025-10-15T00:21:29.368Z"
+    },
+    {
+      "id": "1760487719454",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.4,
+      "humidity": 62,
+      "timestamp": 1760487719454,
+      "createdAt": "2025-10-15T00:21:59.454Z"
+    },
+    {
+      "id": "1760487808835",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760487808835,
+      "createdAt": "2025-10-15T00:23:28.835Z"
+    },
+    {
+      "id": "1760487809692",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760487809692,
+      "createdAt": "2025-10-15T00:23:29.692Z"
+    },
+    {
+      "id": "1760487833329",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 63,
+      "timestamp": 1760487833329,
+      "createdAt": "2025-10-15T00:23:53.329Z"
+    },
+    {
+      "id": "1760487835723",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 63,
+      "timestamp": 1760487835723,
+      "createdAt": "2025-10-15T00:23:55.723Z"
+    },
+    {
+      "id": "1760487838588",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 63,
+      "timestamp": 1760487838588,
+      "createdAt": "2025-10-15T00:23:58.588Z"
+    },
+    {
+      "id": "1760487868867",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760487868867,
+      "createdAt": "2025-10-15T00:24:28.867Z"
+    },
+    {
+      "id": "1760487898815",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 63,
+      "timestamp": 1760487898815,
+      "createdAt": "2025-10-15T00:24:58.815Z"
+    },
+    {
+      "id": "1760487928996",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760487928996,
+      "createdAt": "2025-10-15T00:25:28.996Z"
+    },
+    {
+      "id": "1760487958706",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760487958706,
+      "createdAt": "2025-10-15T00:25:58.706Z"
+    },
+    {
+      "id": "1760487960148",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760487960148,
+      "createdAt": "2025-10-15T00:26:00.148Z"
+    },
+    {
+      "id": "1760487988617",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760487988617,
+      "createdAt": "2025-10-15T00:26:28.617Z"
+    },
+    {
+      "id": "1760488018322",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760488018322,
+      "createdAt": "2025-10-15T00:26:58.322Z"
+    },
+    {
+      "id": "1760488048210",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760488048210,
+      "createdAt": "2025-10-15T00:27:28.210Z"
+    },
+    {
+      "id": "1760488079163",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760488079163,
+      "createdAt": "2025-10-15T00:27:59.163Z"
+    },
+    {
+      "id": "1760488108179",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760488108179,
+      "createdAt": "2025-10-15T00:28:28.179Z"
+    },
+    {
+      "id": "1760488138178",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760488138178,
+      "createdAt": "2025-10-15T00:28:58.178Z"
+    },
+    {
+      "id": "1760488168367",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760488168367,
+      "createdAt": "2025-10-15T00:29:28.367Z"
+    },
+    {
+      "id": "1760488198276",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760488198276,
+      "createdAt": "2025-10-15T00:29:58.276Z"
+    },
+    {
+      "id": "1760488228148",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760488228148,
+      "createdAt": "2025-10-15T00:30:28.148Z"
+    },
+    {
+      "id": "1760488258762",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760488258762,
+      "createdAt": "2025-10-15T00:30:58.762Z"
+    },
+    {
+      "id": "1760488288498",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760488288498,
+      "createdAt": "2025-10-15T00:31:28.498Z"
+    },
+    {
+      "id": "1760488318358",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 63,
+      "timestamp": 1760488318358,
+      "createdAt": "2025-10-15T00:31:58.358Z"
+    },
+    {
+      "id": "1760488348267",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760488348267,
+      "createdAt": "2025-10-15T00:32:28.267Z"
+    },
+    {
+      "id": "1760488378131",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 19.8,
+      "humidity": 62,
+      "timestamp": 1760488378131,
+      "createdAt": "2025-10-15T00:32:58.131Z"
+    },
+    {
+      "id": "1760488408136",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 62,
+      "timestamp": 1760488408136,
+      "createdAt": "2025-10-15T00:33:28.136Z"
+    },
+    {
+      "id": "1760488438174",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 62,
+      "timestamp": 1760488438174,
+      "createdAt": "2025-10-15T00:33:58.174Z"
+    },
+    {
+      "id": "1760488468020",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 62,
+      "timestamp": 1760488468020,
+      "createdAt": "2025-10-15T00:34:28.020Z"
+    },
+    {
+      "id": "1760488498304",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 62,
+      "timestamp": 1760488498304,
+      "createdAt": "2025-10-15T00:34:58.304Z"
+    },
+    {
+      "id": "1760488528189",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 62,
+      "timestamp": 1760488528189,
+      "createdAt": "2025-10-15T00:35:28.189Z"
+    },
+    {
+      "id": "1760488557987",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 62,
+      "timestamp": 1760488557987,
+      "createdAt": "2025-10-15T00:35:57.987Z"
+    },
+    {
+      "id": "1760488588122",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 62,
+      "timestamp": 1760488588122,
+      "createdAt": "2025-10-15T00:36:28.122Z"
+    },
+    {
+      "id": "1760488618086",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 62,
+      "timestamp": 1760488618086,
+      "createdAt": "2025-10-15T00:36:58.086Z"
+    },
+    {
+      "id": "1760488648219",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 62,
+      "timestamp": 1760488648219,
+      "createdAt": "2025-10-15T00:37:28.219Z"
+    },
+    {
+      "id": "1760488677972",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 62,
+      "timestamp": 1760488677972,
+      "createdAt": "2025-10-15T00:37:57.972Z"
+    },
+    {
+      "id": "1760488708205",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 62,
+      "timestamp": 1760488708205,
+      "createdAt": "2025-10-15T00:38:28.205Z"
+    },
+    {
+      "id": "1760488738167",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760488738167,
+      "createdAt": "2025-10-15T00:38:58.167Z"
+    },
+    {
+      "id": "1760488768277",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760488768277,
+      "createdAt": "2025-10-15T00:39:28.277Z"
+    },
+    {
+      "id": "1760488798298",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760488798298,
+      "createdAt": "2025-10-15T00:39:58.298Z"
+    },
+    {
+      "id": "1760488828377",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760488828377,
+      "createdAt": "2025-10-15T00:40:28.377Z"
+    },
+    {
+      "id": "1760488858244",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760488858244,
+      "createdAt": "2025-10-15T00:40:58.244Z"
+    },
+    {
+      "id": "1760488888020",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760488888020,
+      "createdAt": "2025-10-15T00:41:28.020Z"
+    },
+    {
+      "id": "1760488918453",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760488918453,
+      "createdAt": "2025-10-15T00:41:58.453Z"
+    },
+    {
+      "id": "1760488948255",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760488948255,
+      "createdAt": "2025-10-15T00:42:28.255Z"
+    },
+    {
+      "id": "1760488978349",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760488978349,
+      "createdAt": "2025-10-15T00:42:58.349Z"
+    },
+    {
+      "id": "1760489008351",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489008351,
+      "createdAt": "2025-10-15T00:43:28.351Z"
+    },
+    {
+      "id": "1760489038325",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489038325,
+      "createdAt": "2025-10-15T00:43:58.325Z"
+    },
+    {
+      "id": "1760489068446",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489068446,
+      "createdAt": "2025-10-15T00:44:28.446Z"
+    },
+    {
+      "id": "1760489400552",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489400552,
+      "createdAt": "2025-10-15T00:50:00.552Z"
+    },
+    {
+      "id": "1760489402087",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489402087,
+      "createdAt": "2025-10-15T00:50:02.087Z"
+    },
+    {
+      "id": "1760489418184",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489418184,
+      "createdAt": "2025-10-15T00:50:18.184Z"
+    },
+    {
+      "id": "1760489430500",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489430500,
+      "createdAt": "2025-10-15T00:50:30.500Z"
+    },
+    {
+      "id": "1760489467056",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489467056,
+      "createdAt": "2025-10-15T00:51:07.056Z"
+    },
+    {
+      "id": "1760489467990",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489467990,
+      "createdAt": "2025-10-15T00:51:07.990Z"
+    },
+    {
+      "id": "1760489492629",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489492629,
+      "createdAt": "2025-10-15T00:51:32.629Z"
+    },
+    {
+      "id": "1760489493571",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489493571,
+      "createdAt": "2025-10-15T00:51:33.571Z"
+    },
+    {
+      "id": "1760489522122",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489522122,
+      "createdAt": "2025-10-15T00:52:02.122Z"
+    },
+    {
+      "id": "1760489552242",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489552242,
+      "createdAt": "2025-10-15T00:52:32.242Z"
+    },
+    {
+      "id": "1760489582203",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489582203,
+      "createdAt": "2025-10-15T00:53:02.203Z"
+    },
+    {
+      "id": "1760489612225",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489612225,
+      "createdAt": "2025-10-15T00:53:32.225Z"
+    },
+    {
+      "id": "1760489630638",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489630638,
+      "createdAt": "2025-10-15T00:53:50.638Z"
+    },
+    {
+      "id": "1760489631740",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489631740,
+      "createdAt": "2025-10-15T00:53:51.740Z"
+    },
+    {
+      "id": "1760489660357",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489660357,
+      "createdAt": "2025-10-15T00:54:20.357Z"
+    },
+    {
+      "id": "1760489690496",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.2,
+      "humidity": 63,
+      "timestamp": 1760489690496,
+      "createdAt": "2025-10-15T00:54:50.496Z"
+    },
+    {
+      "id": "1760489720599",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489720599,
+      "createdAt": "2025-10-15T00:55:20.599Z"
+    },
+    {
+      "id": "1760489750325",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489750325,
+      "createdAt": "2025-10-15T00:55:50.325Z"
+    },
+    {
+      "id": "1760489751269",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489751269,
+      "createdAt": "2025-10-15T00:55:51.269Z"
+    },
+    {
+      "id": "1760489752236",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489752236,
+      "createdAt": "2025-10-15T00:55:52.236Z"
+    },
+    {
+      "id": "1760489753856",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489753856,
+      "createdAt": "2025-10-15T00:55:53.856Z"
+    },
+    {
+      "id": "1760489754824",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489754824,
+      "createdAt": "2025-10-15T00:55:54.824Z"
+    },
+    {
+      "id": "1760489755788",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489755788,
+      "createdAt": "2025-10-15T00:55:55.788Z"
+    },
+    {
+      "id": "1760489756714",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489756714,
+      "createdAt": "2025-10-15T00:55:56.714Z"
+    },
+    {
+      "id": "1760489757613",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489757613,
+      "createdAt": "2025-10-15T00:55:57.613Z"
+    },
+    {
+      "id": "1760489758452",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489758452,
+      "createdAt": "2025-10-15T00:55:58.452Z"
+    },
+    {
+      "id": "1760489759552",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489759552,
+      "createdAt": "2025-10-15T00:55:59.552Z"
+    },
+    {
+      "id": "1760489760497",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489760497,
+      "createdAt": "2025-10-15T00:56:00.497Z"
+    },
+    {
+      "id": "1760489761324",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489761324,
+      "createdAt": "2025-10-15T00:56:01.324Z"
+    },
+    {
+      "id": "1760489762187",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489762187,
+      "createdAt": "2025-10-15T00:56:02.187Z"
+    },
+    {
+      "id": "1760489763264",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489763264,
+      "createdAt": "2025-10-15T00:56:03.264Z"
+    },
+    {
+      "id": "1760489764266",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489764266,
+      "createdAt": "2025-10-15T00:56:04.266Z"
+    },
+    {
+      "id": "1760489765242",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489765242,
+      "createdAt": "2025-10-15T00:56:05.242Z"
+    },
+    {
+      "id": "1760489766146",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489766146,
+      "createdAt": "2025-10-15T00:56:06.146Z"
+    },
+    {
+      "id": "1760489767164",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489767164,
+      "createdAt": "2025-10-15T00:56:07.164Z"
+    },
+    {
+      "id": "1760489768123",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489768123,
+      "createdAt": "2025-10-15T00:56:08.123Z"
+    },
+    {
+      "id": "1760489769312",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489769312,
+      "createdAt": "2025-10-15T00:56:09.312Z"
+    },
+    {
+      "id": "1760489770271",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489770271,
+      "createdAt": "2025-10-15T00:56:10.272Z"
+    },
+    {
+      "id": "1760489771181",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489771181,
+      "createdAt": "2025-10-15T00:56:11.181Z"
+    },
+    {
+      "id": "1760489772068",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489772068,
+      "createdAt": "2025-10-15T00:56:12.068Z"
+    },
+    {
+      "id": "1760489773902",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489773902,
+      "createdAt": "2025-10-15T00:56:13.902Z"
+    },
+    {
+      "id": "1760489778420",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489778420,
+      "createdAt": "2025-10-15T00:56:18.420Z"
+    },
+    {
+      "id": "1760489781592",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489781592,
+      "createdAt": "2025-10-15T00:56:21.592Z"
+    },
+    {
+      "id": "1760489782421",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489782421,
+      "createdAt": "2025-10-15T00:56:22.421Z"
+    },
+    {
+      "id": "1760489783313",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489783313,
+      "createdAt": "2025-10-15T00:56:23.313Z"
+    },
+    {
+      "id": "1760489784226",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489784226,
+      "createdAt": "2025-10-15T00:56:24.226Z"
+    },
+    {
+      "id": "1760489785029",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489785029,
+      "createdAt": "2025-10-15T00:56:25.029Z"
+    },
+    {
+      "id": "1760489785966",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489785966,
+      "createdAt": "2025-10-15T00:56:25.966Z"
+    },
+    {
+      "id": "1760489786856",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489786856,
+      "createdAt": "2025-10-15T00:56:26.856Z"
+    },
+    {
+      "id": "1760489787727",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489787727,
+      "createdAt": "2025-10-15T00:56:27.727Z"
+    },
+    {
+      "id": "1760489788612",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489788612,
+      "createdAt": "2025-10-15T00:56:28.612Z"
+    },
+    {
+      "id": "1760489789576",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489789576,
+      "createdAt": "2025-10-15T00:56:29.576Z"
+    },
+    {
+      "id": "1760489790453",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489790453,
+      "createdAt": "2025-10-15T00:56:30.453Z"
+    },
+    {
+      "id": "1760489791332",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489791332,
+      "createdAt": "2025-10-15T00:56:31.332Z"
+    },
+    {
+      "id": "1760489792238",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489792238,
+      "createdAt": "2025-10-15T00:56:32.238Z"
+    },
+    {
+      "id": "1760489793108",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489793108,
+      "createdAt": "2025-10-15T00:56:33.108Z"
+    },
+    {
+      "id": "1760489794059",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489794059,
+      "createdAt": "2025-10-15T00:56:34.059Z"
+    },
+    {
+      "id": "1760489794990",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489794990,
+      "createdAt": "2025-10-15T00:56:34.990Z"
+    },
+    {
+      "id": "1760489795824",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489795824,
+      "createdAt": "2025-10-15T00:56:35.824Z"
+    },
+    {
+      "id": "1760489796635",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489796635,
+      "createdAt": "2025-10-15T00:56:36.635Z"
+    },
+    {
+      "id": "1760489797528",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489797528,
+      "createdAt": "2025-10-15T00:56:37.528Z"
+    },
+    {
+      "id": "1760489798531",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489798531,
+      "createdAt": "2025-10-15T00:56:38.531Z"
+    },
+    {
+      "id": "1760489799679",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489799679,
+      "createdAt": "2025-10-15T00:56:39.679Z"
+    },
+    {
+      "id": "1760489800683",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489800683,
+      "createdAt": "2025-10-15T00:56:40.683Z"
+    },
+    {
+      "id": "1760489801613",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489801613,
+      "createdAt": "2025-10-15T00:56:41.613Z"
+    },
+    {
+      "id": "1760489802502",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489802502,
+      "createdAt": "2025-10-15T00:56:42.502Z"
+    },
+    {
+      "id": "1760489803326",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489803326,
+      "createdAt": "2025-10-15T00:56:43.326Z"
+    },
+    {
+      "id": "1760489804171",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489804171,
+      "createdAt": "2025-10-15T00:56:44.171Z"
+    },
+    {
+      "id": "1760489805005",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489805005,
+      "createdAt": "2025-10-15T00:56:45.005Z"
+    },
+    {
+      "id": "1760489805811",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489805811,
+      "createdAt": "2025-10-15T00:56:45.811Z"
+    },
+    {
+      "id": "1760489806636",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489806636,
+      "createdAt": "2025-10-15T00:56:46.636Z"
+    },
+    {
+      "id": "1760489807486",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489807486,
+      "createdAt": "2025-10-15T00:56:47.486Z"
+    },
+    {
+      "id": "1760489808323",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489808323,
+      "createdAt": "2025-10-15T00:56:48.323Z"
+    },
+    {
+      "id": "1760489809135",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489809135,
+      "createdAt": "2025-10-15T00:56:49.135Z"
+    },
+    {
+      "id": "1760489810041",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489810041,
+      "createdAt": "2025-10-15T00:56:50.042Z"
+    },
+    {
+      "id": "1760489810921",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489810921,
+      "createdAt": "2025-10-15T00:56:50.921Z"
+    },
+    {
+      "id": "1760489811826",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489811826,
+      "createdAt": "2025-10-15T00:56:51.826Z"
+    },
+    {
+      "id": "1760489812698",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489812698,
+      "createdAt": "2025-10-15T00:56:52.698Z"
+    },
+    {
+      "id": "1760489813532",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489813532,
+      "createdAt": "2025-10-15T00:56:53.532Z"
+    },
+    {
+      "id": "1760489814376",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489814376,
+      "createdAt": "2025-10-15T00:56:54.376Z"
+    },
+    {
+      "id": "1760489815204",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489815204,
+      "createdAt": "2025-10-15T00:56:55.204Z"
+    },
+    {
+      "id": "1760489816140",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489816140,
+      "createdAt": "2025-10-15T00:56:56.140Z"
+    },
+    {
+      "id": "1760489816951",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489816951,
+      "createdAt": "2025-10-15T00:56:56.951Z"
+    },
+    {
+      "id": "1760489817881",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489817881,
+      "createdAt": "2025-10-15T00:56:57.881Z"
+    },
+    {
+      "id": "1760489818935",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489818935,
+      "createdAt": "2025-10-15T00:56:58.935Z"
+    },
+    {
+      "id": "1760489819812",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489819812,
+      "createdAt": "2025-10-15T00:56:59.812Z"
+    },
+    {
+      "id": "1760489820656",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489820656,
+      "createdAt": "2025-10-15T00:57:00.656Z"
+    },
+    {
+      "id": "1760489821522",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489821522,
+      "createdAt": "2025-10-15T00:57:01.522Z"
+    },
+    {
+      "id": "1760489822382",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489822382,
+      "createdAt": "2025-10-15T00:57:02.382Z"
+    },
+    {
+      "id": "1760489823295",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489823295,
+      "createdAt": "2025-10-15T00:57:03.295Z"
+    },
+    {
+      "id": "1760489824140",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489824140,
+      "createdAt": "2025-10-15T00:57:04.140Z"
+    },
+    {
+      "id": "1760489824954",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489824954,
+      "createdAt": "2025-10-15T00:57:04.954Z"
+    },
+    {
+      "id": "1760489825817",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489825817,
+      "createdAt": "2025-10-15T00:57:05.817Z"
+    },
+    {
+      "id": "1760489826667",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489826667,
+      "createdAt": "2025-10-15T00:57:06.667Z"
+    },
+    {
+      "id": "1760489827642",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489827642,
+      "createdAt": "2025-10-15T00:57:07.642Z"
+    },
+    {
+      "id": "1760489828614",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489828614,
+      "createdAt": "2025-10-15T00:57:08.614Z"
+    },
+    {
+      "id": "1760489829535",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489829535,
+      "createdAt": "2025-10-15T00:57:09.535Z"
+    },
+    {
+      "id": "1760489830512",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489830512,
+      "createdAt": "2025-10-15T00:57:10.512Z"
+    },
+    {
+      "id": "1760489831423",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489831423,
+      "createdAt": "2025-10-15T00:57:11.423Z"
+    },
+    {
+      "id": "1760489832687",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489832687,
+      "createdAt": "2025-10-15T00:57:12.687Z"
+    },
+    {
+      "id": "1760489835855",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489835855,
+      "createdAt": "2025-10-15T00:57:15.855Z"
+    },
+    {
+      "id": "1760489836786",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489836786,
+      "createdAt": "2025-10-15T00:57:16.786Z"
+    },
+    {
+      "id": "1760489838251",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489838251,
+      "createdAt": "2025-10-15T00:57:18.251Z"
+    },
+    {
+      "id": "1760489840069",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489840069,
+      "createdAt": "2025-10-15T00:57:20.069Z"
+    },
+    {
+      "id": "1760489841185",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489841185,
+      "createdAt": "2025-10-15T00:57:21.185Z"
+    },
+    {
+      "id": "1760489842157",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489842157,
+      "createdAt": "2025-10-15T00:57:22.157Z"
+    },
+    {
+      "id": "1760489843092",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489843092,
+      "createdAt": "2025-10-15T00:57:23.092Z"
+    },
+    {
+      "id": "1760489844014",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489844014,
+      "createdAt": "2025-10-15T00:57:24.014Z"
+    },
+    {
+      "id": "1760489844903",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489844903,
+      "createdAt": "2025-10-15T00:57:24.903Z"
+    },
+    {
+      "id": "1760489845944",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489845944,
+      "createdAt": "2025-10-15T00:57:25.944Z"
+    },
+    {
+      "id": "1760489846893",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489846893,
+      "createdAt": "2025-10-15T00:57:26.893Z"
+    },
+    {
+      "id": "1760489847857",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489847857,
+      "createdAt": "2025-10-15T00:57:27.857Z"
+    },
+    {
+      "id": "1760489848893",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489848893,
+      "createdAt": "2025-10-15T00:57:28.893Z"
+    },
+    {
+      "id": "1760489849830",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489849830,
+      "createdAt": "2025-10-15T00:57:29.830Z"
+    },
+    {
+      "id": "1760489850716",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489850716,
+      "createdAt": "2025-10-15T00:57:30.716Z"
+    },
+    {
+      "id": "1760489851741",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489851741,
+      "createdAt": "2025-10-15T00:57:31.741Z"
+    },
+    {
+      "id": "1760489852708",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489852708,
+      "createdAt": "2025-10-15T00:57:32.708Z"
+    },
+    {
+      "id": "1760489853676",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489853676,
+      "createdAt": "2025-10-15T00:57:33.676Z"
+    },
+    {
+      "id": "1760489854625",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489854625,
+      "createdAt": "2025-10-15T00:57:34.625Z"
+    },
+    {
+      "id": "1760489855708",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489855708,
+      "createdAt": "2025-10-15T00:57:35.708Z"
+    },
+    {
+      "id": "1760489857201",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489857201,
+      "createdAt": "2025-10-15T00:57:37.202Z"
+    },
+    {
+      "id": "1760489858178",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489858178,
+      "createdAt": "2025-10-15T00:57:38.178Z"
+    },
+    {
+      "id": "1760489859053",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489859053,
+      "createdAt": "2025-10-15T00:57:39.053Z"
+    },
+    {
+      "id": "1760489860001",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489860001,
+      "createdAt": "2025-10-15T00:57:40.001Z"
+    },
+    {
+      "id": "1760489861141",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489861141,
+      "createdAt": "2025-10-15T00:57:41.141Z"
+    },
+    {
+      "id": "1760489862211",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489862211,
+      "createdAt": "2025-10-15T00:57:42.211Z"
+    },
+    {
+      "id": "1760489863216",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489863216,
+      "createdAt": "2025-10-15T00:57:43.216Z"
+    },
+    {
+      "id": "1760489864277",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489864277,
+      "createdAt": "2025-10-15T00:57:44.277Z"
+    },
+    {
+      "id": "1760489865283",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489865283,
+      "createdAt": "2025-10-15T00:57:45.283Z"
+    },
+    {
+      "id": "1760489866269",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489866269,
+      "createdAt": "2025-10-15T00:57:46.269Z"
+    },
+    {
+      "id": "1760489867305",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489867305,
+      "createdAt": "2025-10-15T00:57:47.305Z"
+    },
+    {
+      "id": "1760489868306",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489868306,
+      "createdAt": "2025-10-15T00:57:48.306Z"
+    },
+    {
+      "id": "1760489869379",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489869379,
+      "createdAt": "2025-10-15T00:57:49.379Z"
+    },
+    {
+      "id": "1760489870805",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489870805,
+      "createdAt": "2025-10-15T00:57:50.805Z"
+    },
+    {
+      "id": "1760489871861",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489871861,
+      "createdAt": "2025-10-15T00:57:51.861Z"
+    },
+    {
+      "id": "1760489873505",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489873505,
+      "createdAt": "2025-10-15T00:57:53.505Z"
+    },
+    {
+      "id": "1760489874555",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489874555,
+      "createdAt": "2025-10-15T00:57:54.555Z"
+    },
+    {
+      "id": "1760489875502",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489875502,
+      "createdAt": "2025-10-15T00:57:55.503Z"
+    },
+    {
+      "id": "1760489876580",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489876580,
+      "createdAt": "2025-10-15T00:57:56.580Z"
+    },
+    {
+      "id": "1760489877677",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489877677,
+      "createdAt": "2025-10-15T00:57:57.677Z"
+    },
+    {
+      "id": "1760489878597",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489878597,
+      "createdAt": "2025-10-15T00:57:58.597Z"
+    },
+    {
+      "id": "1760489879520",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489879520,
+      "createdAt": "2025-10-15T00:57:59.520Z"
+    },
+    {
+      "id": "1760489880577",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489880577,
+      "createdAt": "2025-10-15T00:58:00.577Z"
+    },
+    {
+      "id": "1760489881661",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489881661,
+      "createdAt": "2025-10-15T00:58:01.662Z"
+    },
+    {
+      "id": "1760489882617",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489882617,
+      "createdAt": "2025-10-15T00:58:02.617Z"
+    },
+    {
+      "id": "1760489883844",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489883844,
+      "createdAt": "2025-10-15T00:58:03.844Z"
+    },
+    {
+      "id": "1760489884976",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489884976,
+      "createdAt": "2025-10-15T00:58:04.976Z"
+    },
+    {
+      "id": "1760489886231",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489886231,
+      "createdAt": "2025-10-15T00:58:06.231Z"
+    },
+    {
+      "id": "1760489887254",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489887254,
+      "createdAt": "2025-10-15T00:58:07.254Z"
+    },
+    {
+      "id": "1760489888551",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489888551,
+      "createdAt": "2025-10-15T00:58:08.551Z"
+    },
+    {
+      "id": "1760489889680",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489889680,
+      "createdAt": "2025-10-15T00:58:09.680Z"
+    },
+    {
+      "id": "1760489890879",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489890879,
+      "createdAt": "2025-10-15T00:58:10.879Z"
+    },
+    {
+      "id": "1760489892064",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489892064,
+      "createdAt": "2025-10-15T00:58:12.064Z"
+    },
+    {
+      "id": "1760489893304",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489893304,
+      "createdAt": "2025-10-15T00:58:13.304Z"
+    },
+    {
+      "id": "1760489894353",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489894352,
+      "createdAt": "2025-10-15T00:58:14.353Z"
+    },
+    {
+      "id": "1760489895619",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489895619,
+      "createdAt": "2025-10-15T00:58:15.619Z"
+    },
+    {
+      "id": "1760489896736",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489896736,
+      "createdAt": "2025-10-15T00:58:16.736Z"
+    },
+    {
+      "id": "1760489897691",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489897691,
+      "createdAt": "2025-10-15T00:58:17.691Z"
+    },
+    {
+      "id": "1760489899061",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489899061,
+      "createdAt": "2025-10-15T00:58:19.061Z"
+    },
+    {
+      "id": "1760489900412",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489900412,
+      "createdAt": "2025-10-15T00:58:20.412Z"
+    },
+    {
+      "id": "1760489901648",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489901648,
+      "createdAt": "2025-10-15T00:58:21.648Z"
+    },
+    {
+      "id": "1760489902716",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489902716,
+      "createdAt": "2025-10-15T00:58:22.716Z"
+    },
+    {
+      "id": "1760489904050",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489904050,
+      "createdAt": "2025-10-15T00:58:24.050Z"
+    },
+    {
+      "id": "1760489905217",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489905217,
+      "createdAt": "2025-10-15T00:58:25.217Z"
+    },
+    {
+      "id": "1760489906497",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489906497,
+      "createdAt": "2025-10-15T00:58:26.497Z"
+    },
+    {
+      "id": "1760489907815",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489907815,
+      "createdAt": "2025-10-15T00:58:27.815Z"
+    },
+    {
+      "id": "1760489908954",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489908954,
+      "createdAt": "2025-10-15T00:58:28.954Z"
+    },
+    {
+      "id": "1760489910008",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489910008,
+      "createdAt": "2025-10-15T00:58:30.008Z"
+    },
+    {
+      "id": "1760489911012",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489911012,
+      "createdAt": "2025-10-15T00:58:31.012Z"
+    },
+    {
+      "id": "1760489911975",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489911975,
+      "createdAt": "2025-10-15T00:58:31.975Z"
+    },
+    {
+      "id": "1760489913027",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489913027,
+      "createdAt": "2025-10-15T00:58:33.027Z"
+    },
+    {
+      "id": "1760489914955",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489914955,
+      "createdAt": "2025-10-15T00:58:34.955Z"
+    },
+    {
+      "id": "1760489918006",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489918006,
+      "createdAt": "2025-10-15T00:58:38.006Z"
+    },
+    {
+      "id": "1760489919205",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489919205,
+      "createdAt": "2025-10-15T00:58:39.205Z"
+    },
+    {
+      "id": "1760489920142",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489920142,
+      "createdAt": "2025-10-15T00:58:40.142Z"
+    },
+    {
+      "id": "1760489921139",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489921139,
+      "createdAt": "2025-10-15T00:58:41.139Z"
+    },
+    {
+      "id": "1760489922089",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489922089,
+      "createdAt": "2025-10-15T00:58:42.089Z"
+    },
+    {
+      "id": "1760489923054",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489923054,
+      "createdAt": "2025-10-15T00:58:43.054Z"
+    },
+    {
+      "id": "1760489924098",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489924098,
+      "createdAt": "2025-10-15T00:58:44.098Z"
+    },
+    {
+      "id": "1760489925218",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489925218,
+      "createdAt": "2025-10-15T00:58:45.218Z"
+    },
+    {
+      "id": "1760489926248",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489926248,
+      "createdAt": "2025-10-15T00:58:46.248Z"
+    },
+    {
+      "id": "1760489927184",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489927184,
+      "createdAt": "2025-10-15T00:58:47.184Z"
+    },
+    {
+      "id": "1760489928635",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489928635,
+      "createdAt": "2025-10-15T00:58:48.635Z"
+    },
+    {
+      "id": "1760489929696",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489929696,
+      "createdAt": "2025-10-15T00:58:49.696Z"
+    },
+    {
+      "id": "1760489930788",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489930788,
+      "createdAt": "2025-10-15T00:58:50.788Z"
+    },
+    {
+      "id": "1760489931772",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489931772,
+      "createdAt": "2025-10-15T00:58:51.772Z"
+    },
+    {
+      "id": "1760489932849",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489932849,
+      "createdAt": "2025-10-15T00:58:52.849Z"
+    },
+    {
+      "id": "1760489934362",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489934362,
+      "createdAt": "2025-10-15T00:58:54.362Z"
+    },
+    {
+      "id": "1760489935452",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489935451,
+      "createdAt": "2025-10-15T00:58:55.452Z"
+    },
+    {
+      "id": "1760489936390",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489936390,
+      "createdAt": "2025-10-15T00:58:56.390Z"
+    },
+    {
+      "id": "1760489937341",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489937341,
+      "createdAt": "2025-10-15T00:58:57.341Z"
+    },
+    {
+      "id": "1760489938329",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489938329,
+      "createdAt": "2025-10-15T00:58:58.329Z"
+    },
+    {
+      "id": "1760489939387",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489939387,
+      "createdAt": "2025-10-15T00:58:59.387Z"
+    },
+    {
+      "id": "1760489940453",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489940453,
+      "createdAt": "2025-10-15T00:59:00.453Z"
+    },
+    {
+      "id": "1760489941497",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489941497,
+      "createdAt": "2025-10-15T00:59:01.497Z"
+    },
+    {
+      "id": "1760489942453",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489942453,
+      "createdAt": "2025-10-15T00:59:02.453Z"
+    },
+    {
+      "id": "1760489943461",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489943461,
+      "createdAt": "2025-10-15T00:59:03.461Z"
+    },
+    {
+      "id": "1760489944484",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489944484,
+      "createdAt": "2025-10-15T00:59:04.484Z"
+    },
+    {
+      "id": "1760489945531",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489945531,
+      "createdAt": "2025-10-15T00:59:05.531Z"
+    },
+    {
+      "id": "1760489946570",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489946570,
+      "createdAt": "2025-10-15T00:59:06.570Z"
+    },
+    {
+      "id": "1760489947589",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489947589,
+      "createdAt": "2025-10-15T00:59:07.589Z"
+    },
+    {
+      "id": "1760489948625",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489948625,
+      "createdAt": "2025-10-15T00:59:08.625Z"
+    },
+    {
+      "id": "1760489949346",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489949346,
+      "createdAt": "2025-10-15T00:59:09.346Z"
+    },
+    {
+      "id": "1760489950527",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489950527,
+      "createdAt": "2025-10-15T00:59:10.527Z"
+    },
+    {
+      "id": "1760489951659",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489951659,
+      "createdAt": "2025-10-15T00:59:11.659Z"
+    },
+    {
+      "id": "1760489952732",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489952732,
+      "createdAt": "2025-10-15T00:59:12.732Z"
+    },
+    {
+      "id": "1760489953723",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489953723,
+      "createdAt": "2025-10-15T00:59:13.723Z"
+    },
+    {
+      "id": "1760489954787",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489954787,
+      "createdAt": "2025-10-15T00:59:14.787Z"
+    },
+    {
+      "id": "1760489955737",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489955737,
+      "createdAt": "2025-10-15T00:59:15.737Z"
+    },
+    {
+      "id": "1760489956783",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489956783,
+      "createdAt": "2025-10-15T00:59:16.783Z"
+    },
+    {
+      "id": "1760489957818",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489957818,
+      "createdAt": "2025-10-15T00:59:17.818Z"
+    },
+    {
+      "id": "1760489958815",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489958815,
+      "createdAt": "2025-10-15T00:59:18.815Z"
+    },
+    {
+      "id": "1760489959722",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489959722,
+      "createdAt": "2025-10-15T00:59:19.722Z"
+    },
+    {
+      "id": "1760489960704",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489960704,
+      "createdAt": "2025-10-15T00:59:20.704Z"
+    },
+    {
+      "id": "1760489961756",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489961756,
+      "createdAt": "2025-10-15T00:59:21.756Z"
+    },
+    {
+      "id": "1760489962770",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489962770,
+      "createdAt": "2025-10-15T00:59:22.770Z"
+    },
+    {
+      "id": "1760489963754",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489963754,
+      "createdAt": "2025-10-15T00:59:23.754Z"
+    },
+    {
+      "id": "1760489964779",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489964779,
+      "createdAt": "2025-10-15T00:59:24.779Z"
+    },
+    {
+      "id": "1760489965761",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489965761,
+      "createdAt": "2025-10-15T00:59:25.761Z"
+    },
+    {
+      "id": "1760489966796",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489966796,
+      "createdAt": "2025-10-15T00:59:26.796Z"
+    },
+    {
+      "id": "1760489967796",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489967796,
+      "createdAt": "2025-10-15T00:59:27.796Z"
+    },
+    {
+      "id": "1760489968914",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489968914,
+      "createdAt": "2025-10-15T00:59:28.914Z"
+    },
+    {
+      "id": "1760489969916",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489969916,
+      "createdAt": "2025-10-15T00:59:29.916Z"
+    },
+    {
+      "id": "1760489970929",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489970929,
+      "createdAt": "2025-10-15T00:59:30.929Z"
+    },
+    {
+      "id": "1760489971878",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489971878,
+      "createdAt": "2025-10-15T00:59:31.878Z"
+    },
+    {
+      "id": "1760489972883",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489972883,
+      "createdAt": "2025-10-15T00:59:32.883Z"
+    },
+    {
+      "id": "1760489973863",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489973863,
+      "createdAt": "2025-10-15T00:59:33.863Z"
+    },
+    {
+      "id": "1760489974963",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489974963,
+      "createdAt": "2025-10-15T00:59:34.963Z"
+    },
+    {
+      "id": "1760489976000",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489976000,
+      "createdAt": "2025-10-15T00:59:36.000Z"
+    },
+    {
+      "id": "1760489977111",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489977110,
+      "createdAt": "2025-10-15T00:59:37.111Z"
+    },
+    {
+      "id": "1760489978121",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489978121,
+      "createdAt": "2025-10-15T00:59:38.121Z"
+    },
+    {
+      "id": "1760489979130",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489979130,
+      "createdAt": "2025-10-15T00:59:39.130Z"
+    },
+    {
+      "id": "1760489980209",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489980209,
+      "createdAt": "2025-10-15T00:59:40.209Z"
+    },
+    {
+      "id": "1760489981389",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489981389,
+      "createdAt": "2025-10-15T00:59:41.389Z"
+    },
+    {
+      "id": "1760489983737",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489983737,
+      "createdAt": "2025-10-15T00:59:43.737Z"
+    },
+    {
+      "id": "1760489986314",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489986314,
+      "createdAt": "2025-10-15T00:59:46.314Z"
+    },
+    {
+      "id": "1760489987141",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489987141,
+      "createdAt": "2025-10-15T00:59:47.141Z"
+    },
+    {
+      "id": "1760489988169",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489988169,
+      "createdAt": "2025-10-15T00:59:48.169Z"
+    },
+    {
+      "id": "1760489989088",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489989088,
+      "createdAt": "2025-10-15T00:59:49.088Z"
+    },
+    {
+      "id": "1760489990425",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489990425,
+      "createdAt": "2025-10-15T00:59:50.425Z"
+    },
+    {
+      "id": "1760489993006",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489993006,
+      "createdAt": "2025-10-15T00:59:53.006Z"
+    },
+    {
+      "id": "1760489994205",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489994205,
+      "createdAt": "2025-10-15T00:59:54.205Z"
+    },
+    {
+      "id": "1760489995325",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489995325,
+      "createdAt": "2025-10-15T00:59:55.325Z"
+    },
+    {
+      "id": "1760489996321",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489996321,
+      "createdAt": "2025-10-15T00:59:56.321Z"
+    },
+    {
+      "id": "1760489997203",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489997203,
+      "createdAt": "2025-10-15T00:59:57.203Z"
+    },
+    {
+      "id": "1760489998178",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489998178,
+      "createdAt": "2025-10-15T00:59:58.178Z"
+    },
+    {
+      "id": "1760489999399",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760489999399,
+      "createdAt": "2025-10-15T00:59:59.399Z"
+    },
+    {
+      "id": "1760490000637",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490000637,
+      "createdAt": "2025-10-15T01:00:00.637Z"
+    },
+    {
+      "id": "1760490001636",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490001636,
+      "createdAt": "2025-10-15T01:00:01.636Z"
+    },
+    {
+      "id": "1760490002791",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490002791,
+      "createdAt": "2025-10-15T01:00:02.791Z"
+    },
+    {
+      "id": "1760490003955",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490003955,
+      "createdAt": "2025-10-15T01:00:03.955Z"
+    },
+    {
+      "id": "1760490004934",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490004934,
+      "createdAt": "2025-10-15T01:00:04.934Z"
+    },
+    {
+      "id": "1760490005881",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490005881,
+      "createdAt": "2025-10-15T01:00:05.881Z"
+    },
+    {
+      "id": "1760490006859",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490006859,
+      "createdAt": "2025-10-15T01:00:06.859Z"
+    },
+    {
+      "id": "1760490007802",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490007802,
+      "createdAt": "2025-10-15T01:00:07.802Z"
+    },
+    {
+      "id": "1760490008890",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490008890,
+      "createdAt": "2025-10-15T01:00:08.890Z"
+    },
+    {
+      "id": "1760490010027",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490010027,
+      "createdAt": "2025-10-15T01:00:10.027Z"
+    },
+    {
+      "id": "1760490011099",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490011099,
+      "createdAt": "2025-10-15T01:00:11.099Z"
+    },
+    {
+      "id": "1760490012110",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490012110,
+      "createdAt": "2025-10-15T01:00:12.110Z"
+    },
+    {
+      "id": "1760490013120",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490013120,
+      "createdAt": "2025-10-15T01:00:13.120Z"
+    },
+    {
+      "id": "1760490014087",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490014087,
+      "createdAt": "2025-10-15T01:00:14.087Z"
+    },
+    {
+      "id": "1760490015110",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490015110,
+      "createdAt": "2025-10-15T01:00:15.110Z"
+    },
+    {
+      "id": "1760490016179",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490016179,
+      "createdAt": "2025-10-15T01:00:16.179Z"
+    },
+    {
+      "id": "1760490017237",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490017237,
+      "createdAt": "2025-10-15T01:00:17.237Z"
+    },
+    {
+      "id": "1760490018109",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490018109,
+      "createdAt": "2025-10-15T01:00:18.109Z"
+    },
+    {
+      "id": "1760490019543",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490019543,
+      "createdAt": "2025-10-15T01:00:19.543Z"
+    },
+    {
+      "id": "1760490024212",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490024212,
+      "createdAt": "2025-10-15T01:00:24.212Z"
+    },
+    {
+      "id": "1760490027020",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490027020,
+      "createdAt": "2025-10-15T01:00:27.020Z"
+    },
+    {
+      "id": "1760490027973",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490027973,
+      "createdAt": "2025-10-15T01:00:27.973Z"
+    },
+    {
+      "id": "1760490029200",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490029200,
+      "createdAt": "2025-10-15T01:00:29.200Z"
+    },
+    {
+      "id": "1760490030145",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490030145,
+      "createdAt": "2025-10-15T01:00:30.145Z"
+    },
+    {
+      "id": "1760490031049",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490031049,
+      "createdAt": "2025-10-15T01:00:31.049Z"
+    },
+    {
+      "id": "1760490031960",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490031960,
+      "createdAt": "2025-10-15T01:00:31.960Z"
+    },
+    {
+      "id": "1760490033381",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490033381,
+      "createdAt": "2025-10-15T01:00:33.381Z"
+    },
+    {
+      "id": "1760490034653",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490034653,
+      "createdAt": "2025-10-15T01:00:34.653Z"
+    },
+    {
+      "id": "1760490035578",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490035578,
+      "createdAt": "2025-10-15T01:00:35.578Z"
+    },
+    {
+      "id": "1760490036525",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490036525,
+      "createdAt": "2025-10-15T01:00:36.525Z"
+    },
+    {
+      "id": "1760490037453",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490037453,
+      "createdAt": "2025-10-15T01:00:37.453Z"
+    },
+    {
+      "id": "1760490038309",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490038309,
+      "createdAt": "2025-10-15T01:00:38.309Z"
+    },
+    {
+      "id": "1760490039208",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490039208,
+      "createdAt": "2025-10-15T01:00:39.209Z"
+    },
+    {
+      "id": "1760490040101",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490040101,
+      "createdAt": "2025-10-15T01:00:40.101Z"
+    },
+    {
+      "id": "1760490041051",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490041051,
+      "createdAt": "2025-10-15T01:00:41.051Z"
+    },
+    {
+      "id": "1760490041877",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490041877,
+      "createdAt": "2025-10-15T01:00:41.877Z"
+    },
+    {
+      "id": "1760490042787",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490042787,
+      "createdAt": "2025-10-15T01:00:42.787Z"
+    },
+    {
+      "id": "1760490043705",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490043705,
+      "createdAt": "2025-10-15T01:00:43.705Z"
+    },
+    {
+      "id": "1760490044621",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490044621,
+      "createdAt": "2025-10-15T01:00:44.621Z"
+    },
+    {
+      "id": "1760490045524",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490045524,
+      "createdAt": "2025-10-15T01:00:45.524Z"
+    },
+    {
+      "id": "1760490046443",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490046443,
+      "createdAt": "2025-10-15T01:00:46.443Z"
+    },
+    {
+      "id": "1760490047302",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490047302,
+      "createdAt": "2025-10-15T01:00:47.302Z"
+    },
+    {
+      "id": "1760490048199",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490048199,
+      "createdAt": "2025-10-15T01:00:48.199Z"
+    },
+    {
+      "id": "1760490049187",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490049187,
+      "createdAt": "2025-10-15T01:00:49.187Z"
+    },
+    {
+      "id": "1760490050120",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490050120,
+      "createdAt": "2025-10-15T01:00:50.120Z"
+    },
+    {
+      "id": "1760490050980",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490050980,
+      "createdAt": "2025-10-15T01:00:50.980Z"
+    },
+    {
+      "id": "1760490051816",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490051816,
+      "createdAt": "2025-10-15T01:00:51.816Z"
+    },
+    {
+      "id": "1760490052787",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490052787,
+      "createdAt": "2025-10-15T01:00:52.787Z"
+    },
+    {
+      "id": "1760490053759",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490053759,
+      "createdAt": "2025-10-15T01:00:53.759Z"
+    },
+    {
+      "id": "1760490054764",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490054764,
+      "createdAt": "2025-10-15T01:00:54.764Z"
+    },
+    {
+      "id": "1760490055754",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490055754,
+      "createdAt": "2025-10-15T01:00:55.754Z"
+    },
+    {
+      "id": "1760490056692",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490056692,
+      "createdAt": "2025-10-15T01:00:56.692Z"
+    },
+    {
+      "id": "1760490057662",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490057662,
+      "createdAt": "2025-10-15T01:00:57.662Z"
+    },
+    {
+      "id": "1760490058523",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490058523,
+      "createdAt": "2025-10-15T01:00:58.523Z"
+    },
+    {
+      "id": "1760490059530",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490059530,
+      "createdAt": "2025-10-15T01:00:59.530Z"
+    },
+    {
+      "id": "1760490060516",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490060516,
+      "createdAt": "2025-10-15T01:01:00.516Z"
+    },
+    {
+      "id": "1760490061500",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490061500,
+      "createdAt": "2025-10-15T01:01:01.500Z"
+    },
+    {
+      "id": "1760490062380",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490062380,
+      "createdAt": "2025-10-15T01:01:02.380Z"
+    },
+    {
+      "id": "1760490063295",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490063295,
+      "createdAt": "2025-10-15T01:01:03.295Z"
+    },
+    {
+      "id": "1760490064258",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490064258,
+      "createdAt": "2025-10-15T01:01:04.258Z"
+    },
+    {
+      "id": "1760490065147",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490065147,
+      "createdAt": "2025-10-15T01:01:05.147Z"
+    },
+    {
+      "id": "1760490066035",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490066035,
+      "createdAt": "2025-10-15T01:01:06.035Z"
+    },
+    {
+      "id": "1760490066869",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490066869,
+      "createdAt": "2025-10-15T01:01:06.869Z"
+    },
+    {
+      "id": "1760490067784",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490067784,
+      "createdAt": "2025-10-15T01:01:07.784Z"
+    },
+    {
+      "id": "1760490068722",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490068722,
+      "createdAt": "2025-10-15T01:01:08.722Z"
+    },
+    {
+      "id": "1760490069729",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490069729,
+      "createdAt": "2025-10-15T01:01:09.729Z"
+    },
+    {
+      "id": "1760490070858",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490070858,
+      "createdAt": "2025-10-15T01:01:10.858Z"
+    },
+    {
+      "id": "1760490071822",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490071822,
+      "createdAt": "2025-10-15T01:01:11.822Z"
+    },
+    {
+      "id": "1760490072633",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490072633,
+      "createdAt": "2025-10-15T01:01:12.633Z"
+    },
+    {
+      "id": "1760490073482",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490073482,
+      "createdAt": "2025-10-15T01:01:13.482Z"
+    },
+    {
+      "id": "1760490074389",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490074389,
+      "createdAt": "2025-10-15T01:01:14.389Z"
+    },
+    {
+      "id": "1760490075414",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490075414,
+      "createdAt": "2025-10-15T01:01:15.414Z"
+    },
+    {
+      "id": "1760490076257",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490076257,
+      "createdAt": "2025-10-15T01:01:16.258Z"
+    },
+    {
+      "id": "1760490077116",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490077116,
+      "createdAt": "2025-10-15T01:01:17.116Z"
+    },
+    {
+      "id": "1760490078039",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490078039,
+      "createdAt": "2025-10-15T01:01:18.039Z"
+    },
+    {
+      "id": "1760490080232",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490080232,
+      "createdAt": "2025-10-15T01:01:20.232Z"
+    },
+    {
+      "id": "1760490084260",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490084260,
+      "createdAt": "2025-10-15T01:01:24.260Z"
+    },
+    {
+      "id": "1760490086889",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490086889,
+      "createdAt": "2025-10-15T01:01:26.889Z"
+    },
+    {
+      "id": "1760490087817",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490087817,
+      "createdAt": "2025-10-15T01:01:27.817Z"
+    },
+    {
+      "id": "1760490088843",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490088843,
+      "createdAt": "2025-10-15T01:01:28.843Z"
+    },
+    {
+      "id": "1760490089963",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490089963,
+      "createdAt": "2025-10-15T01:01:29.963Z"
+    },
+    {
+      "id": "1760490090940",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490090940,
+      "createdAt": "2025-10-15T01:01:30.940Z"
+    },
+    {
+      "id": "1760490091885",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490091885,
+      "createdAt": "2025-10-15T01:01:31.885Z"
+    },
+    {
+      "id": "1760490092860",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490092860,
+      "createdAt": "2025-10-15T01:01:32.860Z"
+    },
+    {
+      "id": "1760490093844",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490093844,
+      "createdAt": "2025-10-15T01:01:33.844Z"
+    },
+    {
+      "id": "1760490094814",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490094814,
+      "createdAt": "2025-10-15T01:01:34.814Z"
+    },
+    {
+      "id": "1760490095781",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490095781,
+      "createdAt": "2025-10-15T01:01:35.781Z"
+    },
+    {
+      "id": "1760490096782",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490096782,
+      "createdAt": "2025-10-15T01:01:36.782Z"
+    },
+    {
+      "id": "1760490097754",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490097754,
+      "createdAt": "2025-10-15T01:01:37.754Z"
+    },
+    {
+      "id": "1760490098714",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490098714,
+      "createdAt": "2025-10-15T01:01:38.714Z"
+    },
+    {
+      "id": "1760490100028",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490100028,
+      "createdAt": "2025-10-15T01:01:40.028Z"
+    },
+    {
+      "id": "1760490101537",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490101537,
+      "createdAt": "2025-10-15T01:01:41.537Z"
+    },
+    {
+      "id": "1760490102489",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490102489,
+      "createdAt": "2025-10-15T01:01:42.489Z"
+    },
+    {
+      "id": "1760490103358",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490103358,
+      "createdAt": "2025-10-15T01:01:43.358Z"
+    },
+    {
+      "id": "1760490104202",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490104202,
+      "createdAt": "2025-10-15T01:01:44.202Z"
+    },
+    {
+      "id": "1760490105203",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490105203,
+      "createdAt": "2025-10-15T01:01:45.203Z"
+    },
+    {
+      "id": "1760490106155",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490106155,
+      "createdAt": "2025-10-15T01:01:46.155Z"
+    },
+    {
+      "id": "1760490107083",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490107083,
+      "createdAt": "2025-10-15T01:01:47.083Z"
+    },
+    {
+      "id": "1760490108002",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490108002,
+      "createdAt": "2025-10-15T01:01:48.002Z"
+    },
+    {
+      "id": "1760490108957",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490108957,
+      "createdAt": "2025-10-15T01:01:48.957Z"
+    },
+    {
+      "id": "1760490109843",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490109843,
+      "createdAt": "2025-10-15T01:01:49.843Z"
+    },
+    {
+      "id": "1760490110838",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490110838,
+      "createdAt": "2025-10-15T01:01:50.838Z"
+    },
+    {
+      "id": "1760490111690",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490111690,
+      "createdAt": "2025-10-15T01:01:51.690Z"
+    },
+    {
+      "id": "1760490112628",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490112628,
+      "createdAt": "2025-10-15T01:01:52.628Z"
+    },
+    {
+      "id": "1760490113538",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490113538,
+      "createdAt": "2025-10-15T01:01:53.538Z"
+    },
+    {
+      "id": "1760490114516",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490114516,
+      "createdAt": "2025-10-15T01:01:54.516Z"
+    },
+    {
+      "id": "1760490115506",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490115506,
+      "createdAt": "2025-10-15T01:01:55.506Z"
+    },
+    {
+      "id": "1760490116773",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490116773,
+      "createdAt": "2025-10-15T01:01:56.773Z"
+    },
+    {
+      "id": "1760490119207",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490119207,
+      "createdAt": "2025-10-15T01:01:59.207Z"
+    },
+    {
+      "id": "1760490123540",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490123540,
+      "createdAt": "2025-10-15T01:02:03.540Z"
+    },
+    {
+      "id": "1760490124587",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490124587,
+      "createdAt": "2025-10-15T01:02:04.587Z"
+    },
+    {
+      "id": "1760490125589",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490125589,
+      "createdAt": "2025-10-15T01:02:05.589Z"
+    },
+    {
+      "id": "1760490126627",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490126627,
+      "createdAt": "2025-10-15T01:02:06.627Z"
+    },
+    {
+      "id": "1760490127644",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490127644,
+      "createdAt": "2025-10-15T01:02:07.644Z"
+    },
+    {
+      "id": "1760490128772",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490128772,
+      "createdAt": "2025-10-15T01:02:08.772Z"
+    },
+    {
+      "id": "1760490129835",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490129835,
+      "createdAt": "2025-10-15T01:02:09.835Z"
+    },
+    {
+      "id": "1760490130838",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490130838,
+      "createdAt": "2025-10-15T01:02:10.838Z"
+    },
+    {
+      "id": "1760490131850",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490131850,
+      "createdAt": "2025-10-15T01:02:11.850Z"
+    },
+    {
+      "id": "1760490132876",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490132876,
+      "createdAt": "2025-10-15T01:02:12.876Z"
+    },
+    {
+      "id": "1760490133915",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490133915,
+      "createdAt": "2025-10-15T01:02:13.915Z"
+    },
+    {
+      "id": "1760490134967",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490134967,
+      "createdAt": "2025-10-15T01:02:14.967Z"
+    },
+    {
+      "id": "1760490136021",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490136021,
+      "createdAt": "2025-10-15T01:02:16.021Z"
+    },
+    {
+      "id": "1760490137213",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490137213,
+      "createdAt": "2025-10-15T01:02:17.213Z"
+    },
+    {
+      "id": "1760490138293",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490138293,
+      "createdAt": "2025-10-15T01:02:18.293Z"
+    },
+    {
+      "id": "1760490139392",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490139392,
+      "createdAt": "2025-10-15T01:02:19.392Z"
+    },
+    {
+      "id": "1760490140720",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490140719,
+      "createdAt": "2025-10-15T01:02:20.720Z"
+    },
+    {
+      "id": "1760490141881",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490141881,
+      "createdAt": "2025-10-15T01:02:21.881Z"
+    },
+    {
+      "id": "1760490143052",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490143052,
+      "createdAt": "2025-10-15T01:02:23.053Z"
+    },
+    {
+      "id": "1760490144089",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490144089,
+      "createdAt": "2025-10-15T01:02:24.089Z"
+    },
+    {
+      "id": "1760490145132",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490145132,
+      "createdAt": "2025-10-15T01:02:25.132Z"
+    },
+    {
+      "id": "1760490146150",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490146150,
+      "createdAt": "2025-10-15T01:02:26.150Z"
+    },
+    {
+      "id": "1760490147186",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490147186,
+      "createdAt": "2025-10-15T01:02:27.186Z"
+    },
+    {
+      "id": "1760490148162",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490148162,
+      "createdAt": "2025-10-15T01:02:28.162Z"
+    },
+    {
+      "id": "1760490149213",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490149213,
+      "createdAt": "2025-10-15T01:02:29.214Z"
+    },
+    {
+      "id": "1760490150246",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490150246,
+      "createdAt": "2025-10-15T01:02:30.246Z"
+    },
+    {
+      "id": "1760490151383",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490151383,
+      "createdAt": "2025-10-15T01:02:31.383Z"
+    },
+    {
+      "id": "1760490152427",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490152427,
+      "createdAt": "2025-10-15T01:02:32.427Z"
+    },
+    {
+      "id": "1760490153483",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490153483,
+      "createdAt": "2025-10-15T01:02:33.483Z"
+    },
+    {
+      "id": "1760490154441",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490154441,
+      "createdAt": "2025-10-15T01:02:34.441Z"
+    },
+    {
+      "id": "1760490155447",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490155447,
+      "createdAt": "2025-10-15T01:02:35.447Z"
+    },
+    {
+      "id": "1760490156468",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490156468,
+      "createdAt": "2025-10-15T01:02:36.468Z"
+    },
+    {
+      "id": "1760490157531",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490157531,
+      "createdAt": "2025-10-15T01:02:37.531Z"
+    },
+    {
+      "id": "1760490158567",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490158567,
+      "createdAt": "2025-10-15T01:02:38.567Z"
+    },
+    {
+      "id": "1760490159678",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490159678,
+      "createdAt": "2025-10-15T01:02:39.678Z"
+    },
+    {
+      "id": "1760490160725",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490160725,
+      "createdAt": "2025-10-15T01:02:40.725Z"
+    },
+    {
+      "id": "1760490161751",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490161751,
+      "createdAt": "2025-10-15T01:02:41.751Z"
+    },
+    {
+      "id": "1760490162772",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490162772,
+      "createdAt": "2025-10-15T01:02:42.772Z"
+    },
+    {
+      "id": "1760490163804",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490163804,
+      "createdAt": "2025-10-15T01:02:43.804Z"
+    },
+    {
+      "id": "1760490164811",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490164811,
+      "createdAt": "2025-10-15T01:02:44.811Z"
+    },
+    {
+      "id": "1760490165847",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490165847,
+      "createdAt": "2025-10-15T01:02:45.847Z"
+    },
+    {
+      "id": "1760490167050",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490167050,
+      "createdAt": "2025-10-15T01:02:47.050Z"
+    },
+    {
+      "id": "1760490168185",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490168185,
+      "createdAt": "2025-10-15T01:02:48.185Z"
+    },
+    {
+      "id": "1760490169335",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490169335,
+      "createdAt": "2025-10-15T01:02:49.335Z"
+    },
+    {
+      "id": "1760490170651",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490170651,
+      "createdAt": "2025-10-15T01:02:50.651Z"
+    },
+    {
+      "id": "1760490171732",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490171732,
+      "createdAt": "2025-10-15T01:02:51.732Z"
+    },
+    {
+      "id": "1760490172892",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490172892,
+      "createdAt": "2025-10-15T01:02:52.892Z"
+    },
+    {
+      "id": "1760490173928",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490173928,
+      "createdAt": "2025-10-15T01:02:53.928Z"
+    },
+    {
+      "id": "1760490174944",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490174944,
+      "createdAt": "2025-10-15T01:02:54.944Z"
+    },
+    {
+      "id": "1760490176018",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490176018,
+      "createdAt": "2025-10-15T01:02:56.018Z"
+    },
+    {
+      "id": "1760490177045",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490177045,
+      "createdAt": "2025-10-15T01:02:57.045Z"
+    },
+    {
+      "id": "1760490178029",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490178029,
+      "createdAt": "2025-10-15T01:02:58.029Z"
+    },
+    {
+      "id": "1760490179106",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490179106,
+      "createdAt": "2025-10-15T01:02:59.106Z"
+    },
+    {
+      "id": "1760490180164",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490180164,
+      "createdAt": "2025-10-15T01:03:00.164Z"
+    },
+    {
+      "id": "1760490181193",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490181193,
+      "createdAt": "2025-10-15T01:03:01.193Z"
+    },
+    {
+      "id": "1760490182153",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490182153,
+      "createdAt": "2025-10-15T01:03:02.153Z"
+    },
+    {
+      "id": "1760490183132",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490183132,
+      "createdAt": "2025-10-15T01:03:03.132Z"
+    },
+    {
+      "id": "1760490184067",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490184067,
+      "createdAt": "2025-10-15T01:03:04.067Z"
+    },
+    {
+      "id": "1760490185126",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490185126,
+      "createdAt": "2025-10-15T01:03:05.126Z"
+    },
+    {
+      "id": "1760490186191",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490186191,
+      "createdAt": "2025-10-15T01:03:06.191Z"
+    },
+    {
+      "id": "1760490187123",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490187123,
+      "createdAt": "2025-10-15T01:03:07.123Z"
+    },
+    {
+      "id": "1760490188188",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490188188,
+      "createdAt": "2025-10-15T01:03:08.188Z"
+    },
+    {
+      "id": "1760490189165",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490189165,
+      "createdAt": "2025-10-15T01:03:09.165Z"
+    },
+    {
+      "id": "1760490190164",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490190164,
+      "createdAt": "2025-10-15T01:03:10.164Z"
+    },
+    {
+      "id": "1760490191277",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490191277,
+      "createdAt": "2025-10-15T01:03:11.277Z"
+    },
+    {
+      "id": "1760490192295",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490192295,
+      "createdAt": "2025-10-15T01:03:12.295Z"
+    },
+    {
+      "id": "1760490193520",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490193520,
+      "createdAt": "2025-10-15T01:03:13.520Z"
+    },
+    {
+      "id": "1760490194526",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490194526,
+      "createdAt": "2025-10-15T01:03:14.526Z"
+    },
+    {
+      "id": "1760490196102",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490196102,
+      "createdAt": "2025-10-15T01:03:16.102Z"
+    },
+    {
+      "id": "1760490197183",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490197183,
+      "createdAt": "2025-10-15T01:03:17.183Z"
+    },
+    {
+      "id": "1760490197630",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490197630,
+      "createdAt": "2025-10-15T01:03:17.630Z"
+    },
+    {
+      "id": "1760490197638",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490197638,
+      "createdAt": "2025-10-15T01:03:17.638Z"
+    },
+    {
+      "id": "1760490198810",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490198810,
+      "createdAt": "2025-10-15T01:03:18.810Z"
+    },
+    {
+      "id": "1760490199098",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490199098,
+      "createdAt": "2025-10-15T01:03:19.098Z"
+    },
+    {
+      "id": "1760490200288",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490200288,
+      "createdAt": "2025-10-15T01:03:20.288Z"
+    },
+    {
+      "id": "1760490200377",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490200377,
+      "createdAt": "2025-10-15T01:03:20.377Z"
+    },
+    {
+      "id": "1760490201725",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490201725,
+      "createdAt": "2025-10-15T01:03:21.725Z"
+    },
+    {
+      "id": "1760490201837",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490201837,
+      "createdAt": "2025-10-15T01:03:21.837Z"
+    },
+    {
+      "id": "1760490202896",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490202896,
+      "createdAt": "2025-10-15T01:03:22.896Z"
+    },
+    {
+      "id": "1760490202958",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490202958,
+      "createdAt": "2025-10-15T01:03:22.958Z"
+    },
+    {
+      "id": "1760490204014",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490204014,
+      "createdAt": "2025-10-15T01:03:24.014Z"
+    },
+    {
+      "id": "1760490204054",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490204054,
+      "createdAt": "2025-10-15T01:03:24.054Z"
+    },
+    {
+      "id": "1760490205865",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490205865,
+      "createdAt": "2025-10-15T01:03:25.865Z"
+    },
+    {
+      "id": "1760490205870",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490205870,
+      "createdAt": "2025-10-15T01:03:25.870Z"
+    },
+    {
+      "id": "1760490206891",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490206891,
+      "createdAt": "2025-10-15T01:03:26.891Z"
+    },
+    {
+      "id": "1760490207021",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490207021,
+      "createdAt": "2025-10-15T01:03:27.021Z"
+    },
+    {
+      "id": "1760490207970",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490207970,
+      "createdAt": "2025-10-15T01:03:27.970Z"
+    },
+    {
+      "id": "1760490208152",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490208152,
+      "createdAt": "2025-10-15T01:03:28.152Z"
+    },
+    {
+      "id": "1760490209084",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490209084,
+      "createdAt": "2025-10-15T01:03:29.084Z"
+    },
+    {
+      "id": "1760490209196",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490209196,
+      "createdAt": "2025-10-15T01:03:29.196Z"
+    },
+    {
+      "id": "1760490210266",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490210266,
+      "createdAt": "2025-10-15T01:03:30.266Z"
+    },
+    {
+      "id": "1760490210287",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490210287,
+      "createdAt": "2025-10-15T01:03:30.287Z"
+    },
+    {
+      "id": "1760490211453",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490211453,
+      "createdAt": "2025-10-15T01:03:31.453Z"
+    },
+    {
+      "id": "1760490211470",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490211470,
+      "createdAt": "2025-10-15T01:03:31.470Z"
+    },
+    {
+      "id": "1760490212567",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490212567,
+      "createdAt": "2025-10-15T01:03:32.567Z"
+    },
+    {
+      "id": "1760490212574",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490212574,
+      "createdAt": "2025-10-15T01:03:32.574Z"
+    },
+    {
+      "id": "1760490213612",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490213612,
+      "createdAt": "2025-10-15T01:03:33.612Z"
+    },
+    {
+      "id": "1760490213635",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490213635,
+      "createdAt": "2025-10-15T01:03:33.635Z"
+    },
+    {
+      "id": "1760490214674",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490214674,
+      "createdAt": "2025-10-15T01:03:34.674Z"
+    },
+    {
+      "id": "1760490214879",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490214879,
+      "createdAt": "2025-10-15T01:03:34.879Z"
+    },
+    {
+      "id": "1760490215775",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490215775,
+      "createdAt": "2025-10-15T01:03:35.775Z"
+    },
+    {
+      "id": "1760490215938",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490215938,
+      "createdAt": "2025-10-15T01:03:35.938Z"
+    },
+    {
+      "id": "1760490216905",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490216905,
+      "createdAt": "2025-10-15T01:03:36.905Z"
+    },
+    {
+      "id": "1760490216969",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490216969,
+      "createdAt": "2025-10-15T01:03:36.969Z"
+    },
+    {
+      "id": "1760490218239",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490218239,
+      "createdAt": "2025-10-15T01:03:38.239Z"
+    },
+    {
+      "id": "1760490218398",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490218398,
+      "createdAt": "2025-10-15T01:03:38.398Z"
+    },
+    {
+      "id": "1760490219126",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490219126,
+      "createdAt": "2025-10-15T01:03:39.126Z"
+    },
+    {
+      "id": "1760490219413",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490219413,
+      "createdAt": "2025-10-15T01:03:39.413Z"
+    },
+    {
+      "id": "1760490220263",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490220263,
+      "createdAt": "2025-10-15T01:03:40.263Z"
+    },
+    {
+      "id": "1760490220483",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490220483,
+      "createdAt": "2025-10-15T01:03:40.483Z"
+    },
+    {
+      "id": "1760490221261",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490221261,
+      "createdAt": "2025-10-15T01:03:41.261Z"
+    },
+    {
+      "id": "1760490221558",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490221558,
+      "createdAt": "2025-10-15T01:03:41.558Z"
+    },
+    {
+      "id": "1760490222289",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490222289,
+      "createdAt": "2025-10-15T01:03:42.289Z"
+    },
+    {
+      "id": "1760490222548",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490222548,
+      "createdAt": "2025-10-15T01:03:42.548Z"
+    },
+    {
+      "id": "1760490223428",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490223428,
+      "createdAt": "2025-10-15T01:03:43.428Z"
+    },
+    {
+      "id": "1760490223744",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490223744,
+      "createdAt": "2025-10-15T01:03:43.744Z"
+    },
+    {
+      "id": "1760490224366",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490224366,
+      "createdAt": "2025-10-15T01:03:44.366Z"
+    },
+    {
+      "id": "1760490224789",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490224789,
+      "createdAt": "2025-10-15T01:03:44.789Z"
+    },
+    {
+      "id": "1760490225495",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490225495,
+      "createdAt": "2025-10-15T01:03:45.495Z"
+    },
+    {
+      "id": "1760490226321",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490226321,
+      "createdAt": "2025-10-15T01:03:46.321Z"
+    },
+    {
+      "id": "1760490226482",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490226482,
+      "createdAt": "2025-10-15T01:03:46.482Z"
+    },
+    {
+      "id": "1760490227407",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490227407,
+      "createdAt": "2025-10-15T01:03:47.407Z"
+    },
+    {
+      "id": "1760490227458",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490227458,
+      "createdAt": "2025-10-15T01:03:47.458Z"
+    },
+    {
+      "id": "1760490228528",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490228528,
+      "createdAt": "2025-10-15T01:03:48.528Z"
+    },
+    {
+      "id": "1760490228605",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490228605,
+      "createdAt": "2025-10-15T01:03:48.605Z"
+    },
+    {
+      "id": "1760490229758",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490229758,
+      "createdAt": "2025-10-15T01:03:49.758Z"
+    },
+    {
+      "id": "1760490229853",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490229853,
+      "createdAt": "2025-10-15T01:03:49.853Z"
+    },
+    {
+      "id": "1760490231060",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490231060,
+      "createdAt": "2025-10-15T01:03:51.060Z"
+    },
+    {
+      "id": "1760490231195",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490231195,
+      "createdAt": "2025-10-15T01:03:51.195Z"
+    },
+    {
+      "id": "1760490232423",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490232423,
+      "createdAt": "2025-10-15T01:03:52.423Z"
+    },
+    {
+      "id": "1760490232584",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490232584,
+      "createdAt": "2025-10-15T01:03:52.584Z"
+    },
+    {
+      "id": "1760490233565",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490233565,
+      "createdAt": "2025-10-15T01:03:53.565Z"
+    },
+    {
+      "id": "1760490233645",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490233645,
+      "createdAt": "2025-10-15T01:03:53.645Z"
+    },
+    {
+      "id": "1760490234651",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490234651,
+      "createdAt": "2025-10-15T01:03:54.651Z"
+    },
+    {
+      "id": "1760490234660",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490234660,
+      "createdAt": "2025-10-15T01:03:54.660Z"
+    },
+    {
+      "id": "1760490236422",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490236421,
+      "createdAt": "2025-10-15T01:03:56.422Z"
+    },
+    {
+      "id": "1760490236647",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490236647,
+      "createdAt": "2025-10-15T01:03:56.647Z"
+    },
+    {
+      "id": "1760490237488",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490237488,
+      "createdAt": "2025-10-15T01:03:57.488Z"
+    },
+    {
+      "id": "1760490237765",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490237765,
+      "createdAt": "2025-10-15T01:03:57.765Z"
+    },
+    {
+      "id": "1760490238449",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490238449,
+      "createdAt": "2025-10-15T01:03:58.449Z"
+    },
+    {
+      "id": "1760490238807",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490238807,
+      "createdAt": "2025-10-15T01:03:58.807Z"
+    },
+    {
+      "id": "1760490239480",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490239480,
+      "createdAt": "2025-10-15T01:03:59.480Z"
+    },
+    {
+      "id": "1760490239769",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490239769,
+      "createdAt": "2025-10-15T01:03:59.769Z"
+    },
+    {
+      "id": "1760490240480",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490240480,
+      "createdAt": "2025-10-15T01:04:00.480Z"
+    },
+    {
+      "id": "1760490240887",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490240887,
+      "createdAt": "2025-10-15T01:04:00.887Z"
+    },
+    {
+      "id": "1760490241451",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490241451,
+      "createdAt": "2025-10-15T01:04:01.451Z"
+    },
+    {
+      "id": "1760490241972",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490241972,
+      "createdAt": "2025-10-15T01:04:01.972Z"
+    },
+    {
+      "id": "1760490242420",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490242420,
+      "createdAt": "2025-10-15T01:04:02.420Z"
+    },
+    {
+      "id": "1760490242960",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490242960,
+      "createdAt": "2025-10-15T01:04:02.960Z"
+    },
+    {
+      "id": "1760490243379",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490243379,
+      "createdAt": "2025-10-15T01:04:03.379Z"
+    },
+    {
+      "id": "1760490243984",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490243984,
+      "createdAt": "2025-10-15T01:04:03.984Z"
+    },
+    {
+      "id": "1760490244436",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490244436,
+      "createdAt": "2025-10-15T01:04:04.436Z"
+    },
+    {
+      "id": "1760490245054",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490245054,
+      "createdAt": "2025-10-15T01:04:05.054Z"
+    },
+    {
+      "id": "1760490245634",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490245634,
+      "createdAt": "2025-10-15T01:04:05.634Z"
+    },
+    {
+      "id": "1760490246087",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490246087,
+      "createdAt": "2025-10-15T01:04:06.087Z"
+    },
+    {
+      "id": "1760490246737",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490246737,
+      "createdAt": "2025-10-15T01:04:06.737Z"
+    },
+    {
+      "id": "1760490247171",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490247171,
+      "createdAt": "2025-10-15T01:04:07.171Z"
+    },
+    {
+      "id": "1760490247890",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490247890,
+      "createdAt": "2025-10-15T01:04:07.890Z"
+    },
+    {
+      "id": "1760490248318",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490248318,
+      "createdAt": "2025-10-15T01:04:08.318Z"
+    },
+    {
+      "id": "1760490248878",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490248878,
+      "createdAt": "2025-10-15T01:04:08.878Z"
+    },
+    {
+      "id": "1760490249417",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490249417,
+      "createdAt": "2025-10-15T01:04:09.417Z"
+    },
+    {
+      "id": "1760490249754",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490249754,
+      "createdAt": "2025-10-15T01:04:09.754Z"
+    },
+    {
+      "id": "1760490250402",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490250402,
+      "createdAt": "2025-10-15T01:04:10.402Z"
+    },
+    {
+      "id": "1760490250988",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490250988,
+      "createdAt": "2025-10-15T01:04:10.988Z"
+    },
+    {
+      "id": "1760490251528",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490251528,
+      "createdAt": "2025-10-15T01:04:11.528Z"
+    },
+    {
+      "id": "1760490251914",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490251914,
+      "createdAt": "2025-10-15T01:04:11.914Z"
+    },
+    {
+      "id": "1760490252570",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490252570,
+      "createdAt": "2025-10-15T01:04:12.570Z"
+    },
+    {
+      "id": "1760490253077",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490253077,
+      "createdAt": "2025-10-15T01:04:13.077Z"
+    },
+    {
+      "id": "1760490253637",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490253637,
+      "createdAt": "2025-10-15T01:04:13.637Z"
+    },
+    {
+      "id": "1760490254279",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490254279,
+      "createdAt": "2025-10-15T01:04:14.279Z"
+    },
+    {
+      "id": "1760490254809",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490254809,
+      "createdAt": "2025-10-15T01:04:14.809Z"
+    },
+    {
+      "id": "1760490255410",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490255410,
+      "createdAt": "2025-10-15T01:04:15.410Z"
+    },
+    {
+      "id": "1760490256115",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490256115,
+      "createdAt": "2025-10-15T01:04:16.115Z"
+    },
+    {
+      "id": "1760490257003",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490257003,
+      "createdAt": "2025-10-15T01:04:17.003Z"
+    },
+    {
+      "id": "1760490257329",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490257329,
+      "createdAt": "2025-10-15T01:04:17.329Z"
+    },
+    {
+      "id": "1760490259082",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490259082,
+      "createdAt": "2025-10-15T01:04:19.082Z"
+    },
+    {
+      "id": "1760490260615",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490260615,
+      "createdAt": "2025-10-15T01:04:20.615Z"
+    },
+    {
+      "id": "1760490261509",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490261509,
+      "createdAt": "2025-10-15T01:04:21.509Z"
+    },
+    {
+      "id": "1760490263131",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490263131,
+      "createdAt": "2025-10-15T01:04:23.131Z"
+    },
+    {
+      "id": "1760490266016",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490266016,
+      "createdAt": "2025-10-15T01:04:26.016Z"
+    },
+    {
+      "id": "1760490267021",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490267021,
+      "createdAt": "2025-10-15T01:04:27.021Z"
+    },
+    {
+      "id": "1760490267981",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490267981,
+      "createdAt": "2025-10-15T01:04:27.981Z"
+    },
+    {
+      "id": "1760490269050",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490269050,
+      "createdAt": "2025-10-15T01:04:29.050Z"
+    },
+    {
+      "id": "1760490270079",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490270079,
+      "createdAt": "2025-10-15T01:04:30.079Z"
+    },
+    {
+      "id": "1760490271081",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490271081,
+      "createdAt": "2025-10-15T01:04:31.081Z"
+    },
+    {
+      "id": "1760490272020",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490272020,
+      "createdAt": "2025-10-15T01:04:32.020Z"
+    },
+    {
+      "id": "1760490273047",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490273047,
+      "createdAt": "2025-10-15T01:04:33.047Z"
+    },
+    {
+      "id": "1760490274121",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490274121,
+      "createdAt": "2025-10-15T01:04:34.121Z"
+    },
+    {
+      "id": "1760490275122",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490275122,
+      "createdAt": "2025-10-15T01:04:35.122Z"
+    },
+    {
+      "id": "1760490276157",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490276157,
+      "createdAt": "2025-10-15T01:04:36.157Z"
+    },
+    {
+      "id": "1760490277299",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490277299,
+      "createdAt": "2025-10-15T01:04:37.299Z"
+    },
+    {
+      "id": "1760490278356",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490278356,
+      "createdAt": "2025-10-15T01:04:38.356Z"
+    },
+    {
+      "id": "1760490279399",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490279399,
+      "createdAt": "2025-10-15T01:04:39.399Z"
+    },
+    {
+      "id": "1760490280585",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490280585,
+      "createdAt": "2025-10-15T01:04:40.585Z"
+    },
+    {
+      "id": "1760490281571",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490281571,
+      "createdAt": "2025-10-15T01:04:41.571Z"
+    },
+    {
+      "id": "1760490282594",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490282594,
+      "createdAt": "2025-10-15T01:04:42.594Z"
+    },
+    {
+      "id": "1760490283595",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490283595,
+      "createdAt": "2025-10-15T01:04:43.595Z"
+    },
+    {
+      "id": "1760490284548",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490284548,
+      "createdAt": "2025-10-15T01:04:44.548Z"
+    },
+    {
+      "id": "1760490285511",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490285511,
+      "createdAt": "2025-10-15T01:04:45.511Z"
+    },
+    {
+      "id": "1760490286431",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490286431,
+      "createdAt": "2025-10-15T01:04:46.431Z"
+    },
+    {
+      "id": "1760490287483",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490287483,
+      "createdAt": "2025-10-15T01:04:47.483Z"
+    },
+    {
+      "id": "1760490288522",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490288522,
+      "createdAt": "2025-10-15T01:04:48.522Z"
+    },
+    {
+      "id": "1760490289647",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490289647,
+      "createdAt": "2025-10-15T01:04:49.647Z"
+    },
+    {
+      "id": "1760490290854",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490290854,
+      "createdAt": "2025-10-15T01:04:50.854Z"
+    },
+    {
+      "id": "1760490291943",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490291943,
+      "createdAt": "2025-10-15T01:04:51.943Z"
+    },
+    {
+      "id": "1760490293019",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490293019,
+      "createdAt": "2025-10-15T01:04:53.019Z"
+    },
+    {
+      "id": "1760490294090",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490294090,
+      "createdAt": "2025-10-15T01:04:54.090Z"
+    },
+    {
+      "id": "1760490295081",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490295081,
+      "createdAt": "2025-10-15T01:04:55.081Z"
+    },
+    {
+      "id": "1760490296053",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490296053,
+      "createdAt": "2025-10-15T01:04:56.053Z"
+    },
+    {
+      "id": "1760490297000",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490297000,
+      "createdAt": "2025-10-15T01:04:57.000Z"
+    },
+    {
+      "id": "1760490298341",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490298341,
+      "createdAt": "2025-10-15T01:04:58.341Z"
+    },
+    {
+      "id": "1760490299169",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490299169,
+      "createdAt": "2025-10-15T01:04:59.170Z"
+    },
+    {
+      "id": "1760490299362",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490299362,
+      "createdAt": "2025-10-15T01:04:59.362Z"
+    },
+    {
+      "id": "1760490300133",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490300133,
+      "createdAt": "2025-10-15T01:05:00.133Z"
+    },
+    {
+      "id": "1760490300432",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490300432,
+      "createdAt": "2025-10-15T01:05:00.432Z"
+    },
+    {
+      "id": "1760490301155",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490301155,
+      "createdAt": "2025-10-15T01:05:01.155Z"
+    },
+    {
+      "id": "1760490301600",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490301600,
+      "createdAt": "2025-10-15T01:05:01.600Z"
+    },
+    {
+      "id": "1760490302224",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490302224,
+      "createdAt": "2025-10-15T01:05:02.224Z"
+    },
+    {
+      "id": "1760490302627",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490302627,
+      "createdAt": "2025-10-15T01:05:02.627Z"
+    },
+    {
+      "id": "1760490303220",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490303220,
+      "createdAt": "2025-10-15T01:05:03.220Z"
+    },
+    {
+      "id": "1760490303741",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490303741,
+      "createdAt": "2025-10-15T01:05:03.741Z"
+    },
+    {
+      "id": "1760490304300",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490304300,
+      "createdAt": "2025-10-15T01:05:04.300Z"
+    },
+    {
+      "id": "1760490305002",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490305002,
+      "createdAt": "2025-10-15T01:05:05.002Z"
+    },
+    {
+      "id": "1760490305678",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490305678,
+      "createdAt": "2025-10-15T01:05:05.678Z"
+    },
+    {
+      "id": "1760490306214",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490306214,
+      "createdAt": "2025-10-15T01:05:06.214Z"
+    },
+    {
+      "id": "1760490306863",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490306863,
+      "createdAt": "2025-10-15T01:05:06.863Z"
+    },
+    {
+      "id": "1760490307400",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490307400,
+      "createdAt": "2025-10-15T01:05:07.400Z"
+    },
+    {
+      "id": "1760490308173",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490308173,
+      "createdAt": "2025-10-15T01:05:08.173Z"
+    },
+    {
+      "id": "1760490308534",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490308534,
+      "createdAt": "2025-10-15T01:05:08.534Z"
+    },
+    {
+      "id": "1760490309400",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490309400,
+      "createdAt": "2025-10-15T01:05:09.400Z"
+    },
+    {
+      "id": "1760490309893",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490309893,
+      "createdAt": "2025-10-15T01:05:09.893Z"
+    },
+    {
+      "id": "1760490310368",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490310368,
+      "createdAt": "2025-10-15T01:05:10.368Z"
+    },
+    {
+      "id": "1760490311044",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490311044,
+      "createdAt": "2025-10-15T01:05:11.044Z"
+    },
+    {
+      "id": "1760490311535",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490311535,
+      "createdAt": "2025-10-15T01:05:11.535Z"
+    },
+    {
+      "id": "1760490312081",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490312081,
+      "createdAt": "2025-10-15T01:05:12.081Z"
+    },
+    {
+      "id": "1760490312670",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490312670,
+      "createdAt": "2025-10-15T01:05:12.670Z"
+    },
+    {
+      "id": "1760490313219",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490313219,
+      "createdAt": "2025-10-15T01:05:13.219Z"
+    },
+    {
+      "id": "1760490313765",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490313765,
+      "createdAt": "2025-10-15T01:05:13.765Z"
+    },
+    {
+      "id": "1760490314327",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490314327,
+      "createdAt": "2025-10-15T01:05:14.327Z"
+    },
+    {
+      "id": "1760490314857",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490314857,
+      "createdAt": "2025-10-15T01:05:14.857Z"
+    },
+    {
+      "id": "1760490315410",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490315410,
+      "createdAt": "2025-10-15T01:05:15.410Z"
+    },
+    {
+      "id": "1760490315884",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490315884,
+      "createdAt": "2025-10-15T01:05:15.884Z"
+    },
+    {
+      "id": "1760490316537",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490316537,
+      "createdAt": "2025-10-15T01:05:16.537Z"
+    },
+    {
+      "id": "1760490317031",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490317031,
+      "createdAt": "2025-10-15T01:05:17.031Z"
+    },
+    {
+      "id": "1760490317313",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490317313,
+      "createdAt": "2025-10-15T01:05:17.313Z"
+    },
+    {
+      "id": "1760490318333",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490318333,
+      "createdAt": "2025-10-15T01:05:18.333Z"
+    },
+    {
+      "id": "1760490318531",
+      "hostname": "DREAM_MONITOR",
+      "temperature": 20.6,
+      "humidity": 61,
+      "timestamp": 1760490318531,
+      "createdAt": "2025-10-15T01:05:18.531Z"
+    }
+  ]
+}
