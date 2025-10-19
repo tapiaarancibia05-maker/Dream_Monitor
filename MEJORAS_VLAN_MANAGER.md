@@ -132,3 +132,7 @@ const convertedVlans = data.vlans.map((vlan: any) => ({
 **Endpoint VLANs funcionando**: `GET /vlans` ✅
 
 
+
+
+
+

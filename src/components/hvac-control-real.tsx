@@ -99,7 +99,7 @@ export function HvacControlReal() {
         <CardContent>
           <div className="text-center py-8">
             <p className="text-destructive mb-4">{error}</p>
-            <Button onClick={fetchHVACData} variant="outline">
+            <Button onClick={() => fetchHVACData()} variant="outline">
               Retry Connection
             </Button>
           </div>

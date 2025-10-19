@@ -6,6 +6,7 @@ export interface User {
   id: string;
   username: string;
   email: string;
+  password?: string; // Optional password field for editing
   role: string; // Changed to string to support custom roles
   createdAt: string;
   lastLogin?: string;
@@ -16,6 +17,7 @@ export interface Role {
   id: string;
   name: string;
   description: string;
+  permissions: string[];
   isSystem: boolean;
 }
 
@@ -159,13 +161,18 @@ export function UserProvider({ children }: { children: ReactNode }) {
   };
 
   const addRole = async (roleData: Omit<Role, 'id' | 'createdAt'>) => {
+    // Asegurar que isSystem esté definido
+    const roleWithDefaults = {
+      ...roleData,
+      isSystem: roleData.isSystem ?? false
+    };
     try {
       const response = await fetch('/api/roles', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(roleData),
+        body: JSON.stringify(roleWithDefaults),
       });
 
       if (response.ok) {

@@ -136,7 +136,7 @@ export function HvacControlDetailed() {
             <div className="text-center py-8">
               <AlertCircle className="mx-auto h-12 w-12 text-destructive mb-4" />
               <p className="text-destructive mb-4">{error}</p>
-              <Button onClick={fetchHVACData} variant="outline">
+              <Button onClick={() => fetchHVACData()} variant="outline">
                 Retry Connection
               </Button>
             </div>

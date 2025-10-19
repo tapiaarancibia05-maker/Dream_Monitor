@@ -13,7 +13,10 @@ export default async function Home() {
   let zabbixError = null;
   
   try {
-    const result = await runZabbixFetchData({});
+    const result = await runZabbixFetchData({
+      hostname: 'DREAM_MONITOR',
+      includeHistory: true
+    });
     zabbixData = result.data;
   } catch (error) {
     console.error('Error fetching Zabbix data:', error);
@@ -56,7 +59,7 @@ export default async function Home() {
                 {/* Status Cards Grid - Compact Layout */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3 mb-3 lg:mb-4">
                   <div className="transform hover:scale-105 transition-all duration-300">
-                    <UPSStatus data={zabbixData?.upsStatus} />
+                    <UPSStatus data={zabbixData?.upsStatus || { batteryLevel: 0, load: 0, isOnline: false, voltage: 0, runtime: 0 }} />
                   </div>
                   <div className="transform hover:scale-105 transition-all duration-300">
                     <RouterManagement />

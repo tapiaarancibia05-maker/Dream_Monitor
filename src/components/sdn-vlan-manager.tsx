@@ -82,18 +82,18 @@ export function VlanManager({ routerId, interfaces, onVlanChange }: VlanManagerP
       } else {
         // Fallback a datos mock si RESTCONF falla
         setVlans([
-          { id: 1, name: 'Management', description: 'Management VLAN', interfaces: [] },
-          { id: 10, name: 'Users', description: 'User VLAN', interfaces: [] },
-          { id: 20, name: 'Servers', description: 'Server VLAN', interfaces: [] }
+          { id: 1, name: 'Management', description: 'Management VLAN', interfaces: [], status: 'active' },
+          { id: 10, name: 'Users', description: 'User VLAN', interfaces: [], status: 'active' },
+          { id: 20, name: 'Servers', description: 'Server VLAN', interfaces: [], status: 'active' }
         ]);
       }
     } catch (err: any) {
       setError(err.message);
       // Fallback a datos mock en caso de error
       setVlans([
-        { id: 1, name: 'Management', description: 'Management VLAN', interfaces: [] },
-        { id: 10, name: 'Users', description: 'User VLAN', interfaces: [] },
-        { id: 20, name: 'Servers', description: 'Server VLAN', interfaces: [] }
+        { id: 1, name: 'Management', description: 'Management VLAN', interfaces: [], status: 'active' },
+        { id: 10, name: 'Users', description: 'User VLAN', interfaces: [], status: 'active' }, 
+        { id: 20, name: 'Servers', description: 'Server VLAN', interfaces: [], status: 'active' }
       ]);
     } finally {
       setIsLoading(false);
@@ -320,11 +320,11 @@ export function VlanManager({ routerId, interfaces, onVlanChange }: VlanManagerP
                   </div>
                   <div className="bg-gray-800 p-3 rounded">
                     <span className="text-gray-300">Tipo:</span>
-                    <span className="text-white ml-2">{vlan.type || 'N/A'}</span>
+                    <span className="text-white ml-2">N/A</span>
                   </div>
                   <div className="bg-gray-800 p-3 rounded">
                     <span className="text-gray-300">Fuente:</span>
-                    <span className="text-white ml-2">{vlan.source || 'N/A'}</span>
+                    <span className="text-white ml-2">N/A</span>
                   </div>
                 </div>
 

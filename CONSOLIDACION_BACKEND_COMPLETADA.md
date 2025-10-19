@@ -100,3 +100,7 @@ python start.py
 El backend está listo para ser usado por el frontend Next.js en `http://localhost:8001`.
 
 
+
+
+
+

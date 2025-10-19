@@ -8,23 +8,21 @@ const nextConfig: NextConfig = {
   eslint: {
     ignoreDuringBuilds: true,
   },
-  experimental: {
-    turbo: {
-      rules: {
-        '*.handlebars': {
-          loaders: ['null-loader'],
-          as: '*.js',
-        },
-        '*.dotprompt': {
-          loaders: ['null-loader'],
-          as: '*.js',
-        },
+  turbopack: {
+    rules: {
+      '*.handlebars': {
+        loaders: ['null-loader'],
+        as: '*.js',
       },
-      resolveAlias: {
-        'genkit': './src/ai/_client-shims/empty.ts',
-        'dotprompt': './src/ai/_client-shims/empty.ts',
-        'handlebars': './src/ai/_client-shims/empty.ts',
+      '*.dotprompt': {
+        loaders: ['null-loader'],
+        as: '*.js',
       },
+    },
+    resolveAlias: {
+      'genkit': './src/ai/_client-shims/empty.ts',
+      'dotprompt': './src/ai/_client-shims/empty.ts',
+      'handlebars': './src/ai/_client-shims/empty.ts',
     },
   },
   webpack: (config, { isServer }) => {

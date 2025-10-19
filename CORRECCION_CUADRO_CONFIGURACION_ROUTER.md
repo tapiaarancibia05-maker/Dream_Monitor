@@ -97,3 +97,7 @@ El cuadro de "Configuración del Router" tenía fondo blanco (`bg-blue-50`) que 
 **¡El problema del fondo blanco está completamente solucionado!** 🎉
 
 
+
+
+
+

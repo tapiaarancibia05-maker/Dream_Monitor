@@ -220,3 +220,7 @@ Modificar la interfaz `Interface` en `src/app/sdn-lite/types.ts`
 **¡El código de extracción de interfaces está completamente implementado y funcionando!** 🚀
 
 
+
+
+
+

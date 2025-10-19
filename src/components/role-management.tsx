@@ -55,7 +55,7 @@ export function RoleManagement() {
     }
 
     try {
-      await addRole(newRole);
+      await addRole({ ...newRole, isSystem: false });
       setNewRole({ name: "", description: "", permissions: [] });
       setIsCreateDialogOpen(false);
     } catch (error: any) {

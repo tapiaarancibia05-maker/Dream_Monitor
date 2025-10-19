@@ -10,6 +10,7 @@ export type Permission =
   | 'settings.view'
   | 'settings.edit'
   | 'logs.view'
+  | 'network.view'
   | 'system.admin';
 
 // Definición de roles y sus permisos
@@ -25,6 +26,7 @@ export const ROLE_PERMISSIONS: Record<string, Permission[]> = {
     'settings.view',
     'settings.edit',
     'logs.view',
+    'network.view',
     'system.admin'
   ],
   user: [
@@ -82,6 +84,7 @@ export function getPermissionDescription(permission: Permission): string {
     'settings.view': 'Ver configuración del sistema',
     'settings.edit': 'Editar configuración del sistema',
     'logs.view': 'Ver logs del sistema',
+    'network.view': 'Ver información de red',
     'system.admin': 'Acceso completo al sistema'
   };
 

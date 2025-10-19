@@ -1,5 +1,5 @@
 import axios, { AxiosError } from 'axios';
-import type { ZabbixConfig, ZabbixConnectionError, ZabbixHost, ZabbixItem, ZabbixHistoryPoint } from '@/app/zabbix/types';
+import type { ZabbixConfig, ZabbixHost, ZabbixItem, ZabbixHistoryPoint } from '@/app/zabbix/types';
 
 export class ZabbixService {
   private config: ZabbixConfig;
@@ -99,7 +99,7 @@ export class ZabbixService {
 
       this.authToken = result;
       this.authExpiry = now + 25 * 60 * 1000; // 25 minutes
-      return this.authToken;
+      return this.authToken!;
     } catch (error: any) {
       console.error('Zabbix authentication error:', error);
       
